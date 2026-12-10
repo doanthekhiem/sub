@@ -22,6 +22,8 @@ Nguồn có nhiều mục chồng thời gian. Khi dựng một giọng đọc, 
 
 ## Dùng lại cho bài khác
 
+Đặt tệp nguồn trong dự án và yêu cầu `dịch file <tên file>`. Quy ước này áp dụng toàn bộ hướng dẫn tại [AGENTS.md](AGENTS.md), từ biên dịch đến kiểm định và chuẩn bị nội dung đăng TikTok.
+
 1. Chia SRT nguồn theo đoạn giảng. Giao các đoạn liên tiếp cho agent biên dịch và thống nhất thuật ngữ trước khi ráp.
 2. Lưu bản thảo từng đoạn dưới dạng TSV UTF-8, mỗi dòng chứa ba cột `cue đầu`, `cue cuối` và `lời thoại`. Mỗi nhóm có tối đa một câu. Kể cả dòng lược lời đệm vẫn có đủ hai dấu tab. Các bản thảo phải bao phủ mọi cue nguồn đúng một lần.
 3. Chạy trình ráp với các bản thảo theo đúng thứ tự. Giao hai lượt kiểm định độc lập, cập nhật những chỗ cần sửa rồi kiểm tra lại đầu ra.
@@ -38,3 +40,23 @@ python tools/verify_timing.py 'Kabbalah #1 In the Beginning.srt' 'Kabbalah #1 In
 ```
 
 Hai công cụ dùng thư viện chuẩn của Python 3.10 trở lên. Dự án được quản lý bằng Git trên máy với nhánh `main`.
+
+## Nội dung đăng TikTok
+
+### Tiêu đề dịch
+
+Kabbalah #1 – Thuở ban đầu
+
+### Tiêu đề đăng
+
+Kabbalah là gì? | Tập 1 – Thuở ban đầu
+
+### Mô tả
+
+Kabbalah là gì, và vì sao bài giảng này lại nhắc đến cả Plato lẫn Kant? Tập mở đầu giới thiệu truyền thống huyền nhiệm Do Thái và đặt ra một câu hỏi về ý thức. Chúng ta nhận biết thực tại như thế nào?
+
+Bản thuyết minh tiếng Việt từ bài giảng của Giáo sư Jiang trên kênh Predictive History.
+
+### Hashtag
+
+#Kabbalah #TrietHoc #YThuc #LichSuDuBao #ThuyetMinhTiengViet
