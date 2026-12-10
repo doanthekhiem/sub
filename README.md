@@ -16,25 +16,25 @@ Bản thuyết minh tiếng Việt cho bài giảng **Kabbalah #1: In the Beginn
 
 ## Dùng bản thuyết minh
 
-Mỗi mục là một câu hoặc cụm ý liền mạch. Mục bắt đầu tại mốc bắt đầu của cue nguồn đầu tiên trong nhóm và kết thúc tại mốc kết thúc muộn nhất trong cùng nhóm. Các mốc đều được sao trực tiếp từ SRT tiếng Anh.
+Mỗi mục có một dòng lời thoại, tối đa một câu. Hai lời chào đầu dùng đúng các cặp mốc của mục 1 và 2 trong SRT tiếng Anh. Với các mẩu liền nhau được gộp để thành một câu, mốc bắt đầu lấy từ mục đầu và mốc kết thúc lấy từ mục kết thúc muộn nhất trong nhóm.
 
 Nguồn có nhiều mục chồng thời gian. Khi dựng một giọng đọc, có thể bám mốc bắt đầu và dùng khoảng đến mục kế tiếp để thử nhịp trước khi thu. Các con số nhịp đọc trong biên bản là ước lượng dựa trên chữ viết.
 
 ## Dùng lại cho bài khác
 
 1. Chia SRT nguồn theo đoạn giảng. Giao các đoạn liên tiếp cho agent biên dịch và thống nhất thuật ngữ trước khi ráp.
-2. Lưu bản thảo từng đoạn dưới dạng TSV UTF-8, mỗi dòng chứa ba cột `cue đầu`, `cue cuối` và `lời thoại`. Kể cả dòng lược lời đệm vẫn có đủ hai dấu tab. Các bản thảo phải bao phủ mọi cue nguồn đúng một lần.
+2. Lưu bản thảo từng đoạn dưới dạng TSV UTF-8, mỗi dòng chứa ba cột `cue đầu`, `cue cuối` và `lời thoại`. Mỗi nhóm có tối đa một câu. Kể cả dòng lược lời đệm vẫn có đủ hai dấu tab. Các bản thảo phải bao phủ mọi cue nguồn đúng một lần.
 3. Chạy trình ráp với các bản thảo theo đúng thứ tự. Giao hai lượt kiểm định độc lập, cập nhật những chỗ cần sửa rồi kiểm tra lại đầu ra.
 
 ```powershell
 python tools/build_srt.py 'bai-moi.srt' 'bai-moi.vi.srt' 'bai-moi.cue-map.tsv' 'dau.tsv' 'giua.tsv' 'cuoi.tsv'
-python tools/verify_timing.py 'bai-moi.srt' 'bai-moi.vi.srt' 'bai-moi.cue-map.tsv'
+python tools/verify_timing.py 'bai-moi.srt' 'bai-moi.vi.srt' 'bai-moi.cue-map.tsv' --dubbing
 ```
 
 Để kiểm tra riêng tệp của bài này, chạy lệnh sau từ thư mục dự án.
 
 ```powershell
-python tools/verify_timing.py 'Kabbalah #1 In the Beginning.srt' 'Kabbalah #1 In the Beginning.vi.srt' 'cue-map.tsv'
+python tools/verify_timing.py 'Kabbalah #1 In the Beginning.srt' 'Kabbalah #1 In the Beginning.vi.srt' 'cue-map.tsv' --dubbing
 ```
 
 Hai công cụ dùng thư viện chuẩn của Python 3.10 trở lên. Dự án được quản lý bằng Git trên máy với nhánh `main`.

@@ -3,7 +3,6 @@
 
 import argparse
 import csv
-import textwrap
 from pathlib import Path
 
 from verify_timing import MAP_HEADER, read_srt
@@ -11,7 +10,6 @@ from verify_timing import MAP_HEADER, read_srt
 
 def build(source_path: Path, drafts: list[Path]) -> tuple[str, list[list[int | str]]]:
     source = read_srt(source_path)
-    wrapper = textwrap.TextWrapper(width=48, break_long_words=False, break_on_hyphens=False)
     next_source = 1
     blocks = []
     mapping = []
@@ -36,7 +34,7 @@ def build(source_path: Path, drafts: list[Path]) -> tuple[str, list[list[int | s
                 number = len(blocks) + 1
                 start = source[first - 1].start
                 end = max(source[first - 1:last], key=lambda cue: cue.end_ms).end
-                blocks.append(f"{number}\n{start} --> {end}\n{wrapper.fill(dialogue)}")
+                blocks.append(f"{number}\n{start} --> {end}\n{dialogue}")
                 mapping.append([first, last, number])
 
     if next_source != len(source) + 1:

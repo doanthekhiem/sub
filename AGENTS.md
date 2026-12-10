@@ -5,3 +5,5 @@ Khi được giao một video mới, đọc [quy trình](README.md) và [bảng 
 Giao các đoạn liên tiếp cho những agent dịch theo [vai trò biên dịch](agents/bien-dich.md). Sau khi ráp bài, giao kiểm định cho hai agent độc lập với các agent đã dịch và với nhau. Dùng [vai trò kiểm định ngôn ngữ](agents/kiem-dinh-ngon-ngu.md) và [vai trò kiểm định thời gian](agents/kiem-dinh-thoi-gian.md).
 
 Người điều phối thống nhất thuật ngữ, áp dụng các sửa đổi có căn cứ, kiểm định lại bản cuối và ghi lại kết quả. Giữ tệp nguồn để đối chiếu.
+
+Xuất một dòng lời thoại, tối đa một câu mỗi mục. Tách ở ranh giới lời nói và mốc có trong nguồn khi một nhóm chứa nhiều câu. So từng mốc đầu bài trực tiếp với mục nguồn trước khi bàn giao.

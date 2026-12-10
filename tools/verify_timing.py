@@ -15,6 +15,8 @@ TIMESTAMP = r"[0-9]{2,}:[0-5][0-9]:[0-5][0-9],[0-9]{3}"
 TIMING_LINE = re.compile(rf"({TIMESTAMP})[ \t]+-->[ \t]+({TIMESTAMP})")
 CUE_NUMBER = re.compile(r"[0-9]+")
 READING_UNIT = re.compile(r"[^\W_]+")
+SENTENCE_END = re.compile(r"""[.!?…]+(?=[”»’"')\]]*(?:\s|$))""")
+NAME_SUFFIX_DOT = re.compile(r"\b(Jr|Sr)\.(?=\s)", re.IGNORECASE)
 MAP_HEADER = ["source_first", "source_last", "output_cue"]
 
 
@@ -55,6 +57,15 @@ def read_srt(path: Path) -> list[Cue]:
             raise ValueError(f"{location} starts before the preceding cue starts")
         cues.append(Cue(number, start, end, start_ms, end_ms, "\n".join(lines[2:])))
     return cues
+
+
+def verify_dubbing(cues: list[Cue]) -> None:
+    for cue in cues:
+        if "\n" in cue.text:
+            raise ValueError(f"Output cue {cue.number} has more than one text line")
+        text = NAME_SUFFIX_DOT.sub(r"\1", cue.text)
+        if len(SENTENCE_END.findall(text)) > 1:
+            raise ValueError(f"Output cue {cue.number} has more than one sentence")
 
 
 def verify_map(path: Path, source: list[Cue], output: list[Cue]) -> tuple[int, int, list[str]]:
@@ -165,6 +176,7 @@ def main() -> int:
     parser.add_argument("source", type=Path, help="Source SRT, encoded as UTF-8")
     parser.add_argument("output", type=Path, help="Translated SRT, encoded as UTF-8")
     parser.add_argument("mapping", type=Path, help="TSV map documenting source cue groups")
+    parser.add_argument("--dubbing", action="store_true", help="Require one text line and at most one sentence per cue")
     parser.add_argument("--pace", type=float, default=4.5, help="Written units per second (default 4.5)")
     parser.add_argument("--limit", type=int, default=12, help="Maximum displayed items per pace list (default 12)")
     args = parser.parse_args()
@@ -176,12 +188,16 @@ def main() -> int:
     try:
         source = read_srt(args.source)
         output = read_srt(args.output)
+        if args.dubbing:
+            verify_dubbing(output)
         skipped_groups, skipped_cues, nonfinal_ends = verify_map(args.mapping, source, output)
     except (OSError, ValueError, csv.Error) as error:
         print(f"FAIL   {error}", file=sys.stderr)
         return 1
 
     print("PASS   All output timestamps match their mapped source boundaries exactly.")
+    if args.dubbing:
+        print("       Every output cue has one text line and at most one sentence.")
     print(f"       The map covers every cue, with {skipped_cues} source cues omitted in {skipped_groups} groups.")
     report_timing("Source", source)
     report_timing("Output", output)
