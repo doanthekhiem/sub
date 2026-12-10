@@ -1,0 +1,2 @@
+*.srt text eol=lf whitespace=-blank-at-eof
+cue-map.tsv text eol=lf whitespace=-blank-at-eol
