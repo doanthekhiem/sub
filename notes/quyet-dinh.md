@@ -4,7 +4,7 @@ Các số trong bảng là số cue của phụ đề tiếng Anh. Bản thuyế
 
 ## Khi chuyển lời sang tiếng Việt
 
-- Gộp các mẩu liên tiếp khi chúng thuộc cùng một câu. Mỗi mục có một dòng lời thoại và tối đa một câu. Giữ câu hỏi dẫn dắt, ví dụ, số liệu và phần lặp có chức năng nhấn mạnh. Lược từ đệm, lời vấp và các đoạn tự lặp do nói ngập ngừng.
+- Gộp các mẩu liên tiếp khi chúng thuộc cùng một câu. Mỗi mục có một dòng lời thoại và tối đa một câu. Giữ từ nối để nghe rõ câu này tiếp câu kia ra sao, cùng với lời nhấn, câu hỏi dẫn dắt, ví dụ, số liệu và phần lặp có chủ ý. Chỉ lược tiếng đệm đứng riêng và lời vấp do ngập ngừng.
 - Mốc đầu của mỗi nhóm lấy từ cue đầu. Mốc cuối lấy từ cue kết thúc muộn nhất trong nhóm. Cách này giữ được toàn bộ cửa sổ nguồn khi mốc kết thúc giữa hai cue liền nhau lùi nhẹ.
 - Tệp nguồn quyết định thứ tự và thời gian. Với chỗ câu chữ đáng ngờ, đối chiếu phụ đề tiếng Anh do YouTube tạo và bản chép bài giảng. [Video bài giảng](https://www.youtube.com/watch?v=BsdK3BekJZs) · [Bản chép Predictive History](https://predictivehistory.com/kabbalah-1-in-the-beginning/)
 
@@ -13,8 +13,10 @@ Các số trong bảng là số cue của phụ đề tiếng Anh. Bản thuyế
 | Cue nguồn | Quyết định |
 | --- | --- |
 | 1–2 | Hai câu chào nằm trong phần chữ của mục 1, với dấu chấm cuối dời sang mục 2. Đặt câu chào lại lớp vào mục 1 và lời chào buổi sáng vào mục 2, dùng nguyên từng cặp mốc tiếng Anh. Câu giới thiệu Kabbalah bắt đầu riêng ở mốc của mục 3. |
+| 13–15, 25–28, 31–35 | Giữ «Và đó là lý do», «Và từ đó», «Và về cơ bản» và «Vậy» để nghe rõ người giảng đang nối câu với ý trước hoặc chuyển sang ý mới. |
 | 165–167 | Giữ «200 năm» như trong SRT được cung cấp. Bản chép đối chiếu nêu 20 năm. Đây là điểm còn khác nhau giữa hai bản. [Đoạn về tư duy hiện đại](https://predictivehistory.com/kabbalah-1-in-the-beginning/#modern-thought-and-the-courses-questions) |
 | 173–176, 419–445 | Dùng «cá nhân» trong phần giảng về Freud để đồng nhất với cách gọi trong bản chép đối chiếu. Giữ «ý thức» ở chỗ giảng viên dùng khái niệm này. [Đoạn về Freud](https://predictivehistory.com/kabbalah-1-in-the-beginning/#freud-and-the-individual) |
+| 181–184 | Giữ «dĩ nhiên» ở trong câu khẳng định vì nó thể hiện giọng người nói. Câu đệm đứng riêng ở mục 184 được lược. |
 | 267–274, 294–304 | Dùng «độ cong của không-thời gian» theo bản chép đối chiếu và cách người nói nhắc lại trong bài. [Đoạn về Vụ Nổ Lớn](https://predictivehistory.com/kabbalah-1-in-the-beginning/#the-big-bang) |
 | 341–343, 352–361 | Dùng tên Homo sapiens được nêu trong bản chép và giải nghĩa «người tinh khôn». Giữ số 99,99% theo lời người giảng. SRT dùng cả *ape* và *monkey*, nên bản thuyết minh dùng «vượn» và «khỉ» theo từng chỗ. [Đoạn về Darwin](https://predictivehistory.com/kabbalah-1-in-the-beginning/#darwinism) |
 | 391–392 | Hai cue là một câu. Cue 391 kết thúc lúc `00:20:16,760`, muộn hơn cue 392 đúng 10 mili giây, nên mốc cuối nhóm lấy từ cue 391. |

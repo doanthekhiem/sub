@@ -7,3 +7,5 @@ Giao các đoạn liên tiếp cho những agent dịch theo [vai trò biên d�
 Người điều phối thống nhất thuật ngữ, áp dụng các sửa đổi có căn cứ, kiểm định lại bản cuối và ghi lại kết quả. Giữ tệp nguồn để đối chiếu.
 
 Xuất một dòng lời thoại, tối đa một câu mỗi mục. Tách ở ranh giới lời nói và mốc có trong nguồn khi một nhóm chứa nhiều câu. So từng mốc đầu bài trực tiếp với mục nguồn trước khi bàn giao.
+
+Đọc liền qua các mục để giữ giọng giảng trực tiếp. Giữ từ nối, từ nhấn, lời dẫn câu hỏi và phần lặp có chủ ý, kể cả khi chúng đứng đầu câu. Chỉ lược tiếng đệm và lời vấp không mang chức năng.

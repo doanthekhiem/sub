@@ -8,55 +8,55 @@ Chào buổi sáng, các bạn.
 
 3
 00:00:04,960 --> 00:00:10,740
-Hôm nay chúng ta bắt đầu một loạt bài giảng hoàn toàn mới mang tên Kabbalah.
+Hôm nay, chúng ta bắt đầu một loạt bài giảng hoàn toàn mới, có tên là Kabbalah.
 
 4
 00:00:21,280 --> 00:00:27,720
-Chúng ta đang xây dựng một ngành nghiên cứu mới gọi là lịch sử dự báo.
+Chúng ta đang xây dựng một ngành nghiên cứu mới, gọi là lịch sử dự báo.
 
 5
 00:00:31,910 --> 00:00:40,190
-Ý tưởng là bằng cách hiểu quá khứ và nghiên cứu hiện tại, chúng ta thực sự có thể đưa ra những dự đoán về tương lai.
+Và ý tưởng ở đây là, khi hiểu quá khứ và nghiên cứu hiện tại, chúng ta thật sự có thể dự đoán được tương lai.
 
 6
 00:00:44,060 --> 00:00:52,330
-Trong khuôn khổ dự án đang thực hiện này, chúng ta đã bắt đầu với lý thuyết trò chơi rồi áp dụng lý thuyết đó vào địa chính trị.
+Và trong dự án mà chúng ta đang làm, đầu tiên ta tìm hiểu lý thuyết trò chơi và áp dụng nó vào địa chính trị.
 
 7
 00:00:54,430 --> 00:01:04,110
-Vì vậy, chúng ta phân tích động cơ và những lợi ích thúc đẩy các quốc gia khác nhau hành động.
+Và đó là lý do chúng ta phân tích động cơ và lợi ích thúc đẩy các quốc gia khác nhau hành động.
 
 8
 00:01:05,470 --> 00:01:12,880
-Nhờ vậy, chúng ta đã có thể đưa ra những dự đoán khá táo bạo và chính xác.
+Nhờ vậy mà chúng ta đã đưa ra được những dự đoán khá táo bạo và chính xác.
 
 9
 00:01:10,680 --> 00:01:17,830
-Chúng ta đã dự đoán rằng Trump sẽ thắng cử năm 2024 và sẽ phát động chiến tranh với Iran.
+Chẳng hạn, ta dự đoán Trump sẽ thắng cử năm 2024 và ông ấy sẽ phát động chiến tranh với Iran.
 
 10
 00:01:15,140 --> 00:01:20,220
-Chúng ta cũng dự đoán cuối cùng Hoa Kỳ sẽ thua cuộc chiến ấy.
+Và ta dự đoán rằng cuối cùng Hoa Kỳ sẽ thua cuộc chiến này.
 
 11
 00:01:21,920 --> 00:01:29,680
-Sau đó, chúng ta chuyển sang nghiên cứu lịch sử và cố gắng tìm hiểu toàn bộ lịch sử bí mật của nền văn minh nhân loại.
+Rồi chúng ta chuyển sang lịch sử và tìm cách hiểu toàn bộ lịch sử bí mật của nền văn minh nhân loại.
 
 12
 00:01:32,400 --> 00:01:41,800
-Từ đó, chúng ta rút ra một số nhận định khái quát và nhận ra những điểm chung trong cách các xã hội hưng thịnh rồi suy tàn.
+Và từ đó, ta rút ra được vài nhận định chung và nhận ra những điểm giống nhau trong cách các xã hội hưng thịnh rồi suy tàn.
 
 13
 00:01:43,510 --> 00:01:53,060
-Hôm nay chúng ta bắt đầu tìm hiểu Kabbalah, một phần của các truyền thống huyền bí.
+Hôm nay, chúng ta bắt đầu tìm hiểu Kabbalah, một phần của các truyền thống huyền bí.
 
 14
 00:01:54,710 --> 00:02:02,030
-Về cơ bản, Kabbalah thuộc về lĩnh vực huyền nhiệm Do Thái.
+Và về cơ bản, Kabbalah thuộc về truyền thống huyền nhiệm Do Thái.
 
 15
 00:02:00,410 --> 00:02:08,760
-Để hiểu Kabbalah là gì, hãy quay về năm 70 Công nguyên.
+Vậy, để hiểu Kabbalah là gì, chúng ta hãy quay về năm 70 Công nguyên.
 
 16
 00:02:10,970 --> 00:02:16,120
@@ -64,135 +64,135 @@ Về cơ bản, Kabbalah thuộc về lĩnh vực huyền nhiệm Do Thái.
 
 17
 00:02:18,960 --> 00:02:28,380
-Đền Thờ Thứ Hai là nhà của Thiên Chúa, là nhà của Yahweh, Thiên Chúa của người Do Thái.
+Đền Thờ Thứ Hai ấy là nhà của Thiên Chúa, là nhà của Yahweh, Thiên Chúa của người Do Thái.
 
 18
 00:02:29,150 --> 00:02:37,330
-Toàn bộ đời sống tôn giáo khi ấy xoay quanh việc hiến tế động vật tại ngôi đền để tôn vinh Thiên Chúa.
+Và cả đời sống tôn giáo khi ấy xoay quanh việc hiến tế động vật tại ngôi đền này để tôn vinh Thiên Chúa của họ.
 
 19
 00:02:39,750 --> 00:02:47,830
-Vì người Do Thái không chịu khuất phục trước hoàng đế La Mã, người La Mã đã phá hủy Đền Thờ Thứ Hai.
+Người Do Thái không chịu cúi đầu trước hoàng đế La Mã, nên người La Mã đã phá hủy Đền Thờ Thứ Hai.
 
 20
 00:02:49,520 --> 00:02:58,760
-Trong 50 năm tiếp theo, người Do Thái nhiều lần nổi dậy để giành lại vùng đất thiêng và xây lại đền thờ.
+Và trong 50 năm sau đó, người Do Thái nhiều lần nổi dậy để giành lại vùng đất thiêng và xây lại đền thờ.
 
 21
 00:03:02,110 --> 00:03:11,280
-Những cuộc nổi dậy ấy thất bại, dẫn đến việc phần lớn người Do Thái bị bắt làm nô lệ, bị bức hại và bị sát hại.
+Các cuộc nổi dậy đó đều thất bại, khiến phần lớn người Do Thái bị bắt làm nô lệ, bị bức hại và bị giết.
 
 22
 00:03:14,390 --> 00:03:20,610
-Trước tình thế ấy, Do Thái giáo buộc phải tự đổi mới.
+Vì thế, Do Thái giáo buộc phải tự đổi mới.
 
 23
 00:03:19,000 --> 00:03:24,740
-Do Thái giáo thôi lấy nghi lễ hiến tế làm nền tảng.
+Nghi lễ hiến tế không còn là nền tảng của Do Thái giáo nữa.
 
 24
 00:03:22,510 --> 00:03:29,000
-Tôn giáo này chuyển sang dựa trên luật truyền khẩu, điều ngày nay ta gọi là thẩm quyền của các rabbi.
+Thay vào đó là luật truyền khẩu, điều mà ngày nay ta gọi là thẩm quyền của các rabbi.
 
 25
 00:03:34,740 --> 00:03:38,840
-Từ đó hình thành Do Thái giáo hiện đại.
+Và từ đó mà có Do Thái giáo hiện đại.
 
 26
 00:03:39,020 --> 00:03:45,460
-Kabbalah trỗi dậy cùng với sự gia tăng thẩm quyền của các rabbi.
+Nhưng khi các rabbi có thêm thẩm quyền thì Kabbalah cũng trỗi dậy.
 
 27
 00:03:49,760 --> 00:04:03,270
-Kabbalah tìm cách hiểu Kinh Thánh và trải nghiệm của người Do Thái qua lăng kính vũ trụ học.
+Và Kabbalah tìm cách hiểu Kinh Thánh và trải nghiệm của người Do Thái qua góc nhìn vũ trụ học.
 
 28
 00:04:08,380 --> 00:04:16,810
-Xuyên suốt lịch sử, những người theo truyền thống huyền nhiệm coi vũ trụ là một thực thể có ý thức, mang bản chất tâm linh và có chủ đích.
+Suốt chiều dài lịch sử, những người theo truyền thống huyền nhiệm vẫn coi vũ trụ là có ý thức, có tính tâm linh và có chủ đích.
 
 29
 00:04:20,100 --> 00:04:30,880
-Ta có thể gọi đó là truyền thống Hermetic hay truyền thống Plato.
+Và ta có thể gọi đó là truyền thống Hermetic hay truyền thống Plato.
 
 30
 00:04:27,830 --> 00:04:33,070
-Cách nhìn ấy có nhiều tên gọi khác nhau.
+Cách nhìn này có nhiều tên gọi khác nhau.
 
 31
 00:04:30,880 --> 00:04:36,010
-Trong suốt loạt bài, chúng ta sẽ tìm hiểu kỹ những truyền thống này.
+Chúng ta sẽ đi sâu vào những truyền thống đó trong suốt loạt bài.
 
 32
 00:04:36,810 --> 00:04:43,890
-Nhưng trước mắt, tôi chỉ muốn các bạn nắm một điều.
+Nhưng bây giờ, tôi chỉ muốn các bạn hiểu một điều thôi.
 
 33
 00:04:41,410 --> 00:04:48,880
-Xuyên suốt lịch sử, nhiều người thuộc các truyền thống huyền nhiệm khác nhau tin rằng vũ trụ có ý thức, mang bản chất tâm linh và có chủ đích.
+Suốt chiều dài lịch sử, có nhiều người thuộc các truyền thống huyền nhiệm khác nhau tin rằng vũ trụ có ý thức, có tính tâm linh và có chủ đích.
 
 34
 00:04:50,080 --> 00:04:57,210
-Những người theo truyền thống huyền nhiệm Do Thái vận dụng chính truyền thống này để hiểu Kinh Thánh.
+Và những người theo truyền thống huyền nhiệm Do Thái đem cách nhìn ấy vào việc tìm hiểu Kinh Thánh.
 
 35
 00:04:57,460 --> 00:05:03,030
-Bản thân Kinh Thánh ghi lại trải nghiệm lịch sử của người Do Thái.
+Còn bản thân Kinh Thánh thì ghi lại trải nghiệm lịch sử của người Do Thái.
 
 36
 00:05:03,410 --> 00:05:10,210
-Theo cách nhìn của những người ấy, Kabbalah về cơ bản chính là Kinh Thánh.
+Vậy theo cách nhìn của những người ấy, Kabbalah về cơ bản chính là Kinh Thánh.
 
 37
 00:05:07,750 --> 00:05:17,100
-Kinh Thánh về cơ bản là trải nghiệm lịch sử của người Do Thái, và chính trải nghiệm ấy cũng là Kabbalah.
+Kinh Thánh thì về cơ bản là trải nghiệm lịch sử của người Do Thái, và chính trải nghiệm đó lại là Kabbalah.
 
 38
 00:05:14,580 --> 00:05:20,610
-Đó chính là bộ ba gắn bó với nhau trong tư tưởng Do Thái suốt chiều dài lịch sử.
+Vậy đó chính là bộ ba gắn với nhau trong tư tưởng Do Thái suốt chiều dài lịch sử.
 
 39
 00:05:21,940 --> 00:05:29,640
-Kabbalah có nghĩa đen là «tiếp nhận», tức là những người theo truyền thống này không tự bịa ra điều gì.
+Kabbalah nghĩa đen là «tiếp nhận», tức là những người theo truyền thống này không tự bịa ra điều gì cả.
 
 40
 00:05:29,990 --> 00:05:40,980
-Họ chỉ làm trung gian để tiếp nhận điều thiêng liêng, qua đó thấu hiểu tâm trí của Thiên Chúa.
+Họ chỉ làm trung gian cho điều thiêng liêng để hiểu được tâm trí của Thiên Chúa.
 
 41
 00:05:36,270 --> 00:05:40,980
-Đó chính là Kabbalah.
+Vậy đó chính là Kabbalah.
 
 42
 00:05:43,520 --> 00:05:53,320
-Trong suốt loạt bài này, tôi muốn trình bày với các bạn một luận điểm táo bạo và mang tính cách mạng.
+Và suốt loạt bài này, tôi muốn đưa ra với các bạn một luận điểm rất táo bạo, một luận điểm mang tính cách mạng.
 
 43
 00:05:50,830 --> 00:05:55,760
-Luận điểm ấy là Kabbalah chính là thế lực đang chi phối thế giới ngày nay.
+Tôi cho rằng chính Kabbalah là thế lực đang chi phối thế giới ngày nay.
 
 44
 00:06:03,250 --> 00:06:14,280
-Bằng cách nào đó, qua hàng nghìn năm, Kabbalah đã đổi khác, từ chỗ là truyền thống huyền nhiệm của một nhóm rất nhỏ các nhà tư tưởng Do Thái.
+Bằng cách nào đó, qua hàng nghìn năm, Kabbalah đã đổi khác kể từ thời nó chỉ là truyền thống huyền nhiệm của một nhóm rất nhỏ các nhà tư tưởng Do Thái.
 
 45
 00:06:12,280 --> 00:06:18,040
-Kabbalah đã trở thành một thế lực chi phối thế giới và là hệ tư tưởng chủ đạo của giới tinh hoa toàn cầu.
+Nó đã trở thành một thế lực chi phối thế giới và là hệ tư tưởng chủ đạo của giới tinh hoa toàn cầu.
 
 46
 00:06:22,280 --> 00:06:26,210
-Đó chính là chủ đề của loạt bài này.
+Và đó chính là chủ đề của loạt bài này.
 
 47
 00:06:26,560 --> 00:06:36,740
-Khi chúng ta hiểu Kabbalah và các bạn nắm được ảnh hưởng của nó đối với thế giới hiện đại, mô hình lịch sử dự báo về cơ bản sẽ hoàn chỉnh.
+Khi chúng ta hiểu Kabbalah và khi các bạn hiểu nó ảnh hưởng thế nào đến thế giới hiện đại, mô hình lịch sử dự báo về cơ bản sẽ hoàn chỉnh.
 
 48
 00:06:38,970 --> 00:06:45,330
-Chúng ta sẽ còn phải tinh chỉnh mô hình này trong vài năm tới.
+Chúng ta sẽ còn phải chỉnh lại mô hình này trong vài năm tới.
 
 49
 00:06:43,490 --> 00:06:49,020
-Nhưng giờ đây, chúng ta đã có ba trụ cột chính của lịch sử dự báo.
+Nhưng đến giờ, ta đã có ba trụ cột chính của lịch sử dự báo.
 
 50
 00:06:49,560 --> 00:06:54,930
@@ -200,83 +200,83 @@ Nhưng giờ đây, chúng ta đã có ba trụ cột chính của lịch sử d
 
 51
 00:06:55,430 --> 00:06:59,960
-Đó là dự án đang ở trước mắt chúng ta.
+Vậy đó là dự án mà chúng ta sắp làm.
 
 52
 00:07:01,240 --> 00:07:10,290
-Dĩ nhiên, bàn về Kabbalah, Kinh Thánh và trải nghiệm của người Do Thái là một công việc rất lớn.
+Dĩ nhiên, nói về Kabbalah, Kinh Thánh và trải nghiệm của người Do Thái là một việc rất lớn.
 
 53
 00:07:07,960 --> 00:07:14,350
-May thay, có rất nhiều tài liệu, vì hóa ra người Do Thái rất thích nói về chính mình.
+Nhưng may là có rất nhiều tài liệu, vì hóa ra người Do Thái rất thích nói về chính mình.
 
 54
 00:07:16,370 --> 00:07:25,780
-Có rất nhiều sách và nguồn tư liệu hay cho thấy tất cả những điều ấy liên hệ với nhau thế nào.
+Vậy nên ta có rất nhiều sách hay và nguồn tư liệu tốt cho thấy mọi thứ ở đây liên hệ với nhau thế nào.
 
 55
 00:07:23,260 --> 00:07:29,940
-Những tư liệu ấy còn cho thấy cuối cùng các mối liên hệ đó tác động ra sao đến lịch sử thế giới.
+Và ta cũng thấy cuối cùng những điều này ảnh hưởng ra sao đến lịch sử thế giới.
 
 56
 00:07:27,800 --> 00:07:37,810
-Nhiều cuốn trong số đó do chính người Do Thái viết để cố gắng lý giải trải nghiệm lịch sử của mình.
+Và chính người Do Thái đã viết nhiều cuốn trong số đó để tìm cách hiểu trải nghiệm lịch sử của mình.
 
 57
 00:07:35,590 --> 00:07:43,600
-Đây sẽ là nguồn tư liệu chính, là những tài liệu chúng ta sử dụng xuyên suốt khóa học.
+Và đó sẽ là nguồn chính, là tài liệu chính chúng ta dùng suốt khóa học.
 
 58
 00:07:46,480 --> 00:07:55,910
-Trong bài giảng đầu tiên, tôi muốn nói về điều làm Kabbalah khác biệt và lý do nó vẫn là một bí ẩn với phần lớn mọi người.
+Vậy trong bài đầu tiên này, tôi muốn nói về điều làm Kabbalah khác biệt và vì sao nó vẫn là một bí ẩn với hầu hết mọi người.
 
 59
 00:07:59,220 --> 00:08:09,370
-Hóa ra suốt những năm đi học, nếu muốn thành công, các bạn được dạy phải nhìn thế giới qua một thế giới quan nhất định.
+Hóa ra suốt những năm đi học, nếu muốn thành công, các bạn được dạy phải nhìn thế giới theo một thế giới quan nhất định.
 
 60
 00:08:09,380 --> 00:08:20,050
-Các bạn được dạy nhìn thế giới qua một lăng kính nhất định, một lăng kính rất cứng nhắc và khó thay đổi.
+Các bạn được dạy nhìn thế giới qua một lăng kính nhất định, mà lăng kính đó thì rất cứng nhắc, rất khó thay đổi.
 
 61
 00:08:16,450 --> 00:08:27,520
-Các bạn phải tin rằng thế giới tự phát sinh, hình thành do ngẫu nhiên và chỉ gồm vật chất.
+Các bạn phải tin rằng thế giới tự hình thành, hoàn toàn do ngẫu nhiên, và chỉ gồm vật chất.
 
 62
 00:08:30,630 --> 00:08:40,060
-Ở trường, các bạn được dạy bốn học thuyết lớn, rồi truyền thông và văn hóa tiếp tục củng cố chúng.
+Ở trường, các bạn được dạy bốn học thuyết lớn, và truyền thông cũng như văn hóa tiếp tục củng cố chúng.
 
 63
 00:08:37,950 --> 00:08:46,220
-Các học thuyết ấy khiến các bạn tin rằng vũ trụ tự phát sinh, không theo thiết kế nào, và các lực trong đó vận hành ngẫu nhiên, hỗn loạn.
+Các học thuyết đó khiến các bạn tin vũ trụ tự hình thành, chẳng theo thiết kế nào, và các lực thì vận hành ngẫu nhiên, hỗn loạn.
 
 64
 00:08:44,410 --> 00:08:51,590
-Các bạn cũng được dạy rằng mọi thứ đều là vật chất.
+Và các bạn còn được dạy rằng mọi thứ đều là vật chất.
 
 65
 00:08:48,270 --> 00:09:00,100
-Xét trên quy mô vũ trụ, chỉ những gì nhìn thấy được mới đáng kể.
+Tức là trong toàn bộ vũ trụ, chỉ những gì nhìn thấy được mới đáng kể.
 
 66
 00:08:57,760 --> 00:09:05,630
-Ba quan niệm ấy được củng cố bởi bốn học thuyết lớn được phát hiện trong 200 năm qua.
+Và ba cách nghĩ đó được củng cố bởi bốn học thuyết lớn ra đời trong 200 năm qua.
 
 67
 00:09:05,950 --> 00:09:09,840
-Thứ nhất là thuyết Vụ Nổ Lớn, hay Big Bang.
+Đầu tiên là thuyết Vụ Nổ Lớn, hay Big Bang.
 
 68
 00:09:14,330 --> 00:09:21,340
-Tiếp đến là học thuyết Darwin, tức thuyết chọn lọc tự nhiên và tiến hóa.
+Rồi đến học thuyết Darwin, tức thuyết chọn lọc tự nhiên và tiến hóa.
 
 69
 00:09:18,960 --> 00:09:23,860
-Kế đó là chủ nghĩa Marx, tức cách lý giải lịch sử theo quan điểm duy vật của Marx.
+Và còn có chủ nghĩa Marx, tức cách Marx giải thích lịch sử theo quan điểm duy vật.
 
 70
 00:09:29,160 --> 00:09:37,940
-Rồi đến Freud, người đưa ra quan niệm về cá nhân hiện đại, trong đó ý thức tự nó là cả một vũ trụ.
+Và rồi, dĩ nhiên, còn có Freud, người cho ta cách hiểu về cá nhân hiện đại, với ý thức tự nó là cả một vũ trụ.
 
 71
 00:09:38,730 --> 00:09:42,980
@@ -284,91 +284,91 @@ Rồi đến Freud, người đưa ra quan niệm về cá nhân hiện đại, 
 
 72
 00:09:40,730 --> 00:09:48,170
-Hãy hình dung đó là cả một đại dương, và chính nó thực sự chi phối ý định và hành vi của con người.
+Hãy hình dung đó là cả một đại dương, mà chính nó mới thật sự chi phối ý định và hành vi của con người.
 
 73
 00:09:50,700 --> 00:09:55,270
-Cả bốn học thuyết đều dẫn đến một kết luận chung.
+Và rốt cuộc, cả bốn có chung một kết luận.
 
 74
 00:09:53,000 --> 00:09:59,990
-Không có Thiên Chúa, không có kế hoạch nào định sẵn và cũng không có sự sống sau khi chết.
+Theo đó thì dĩ nhiên là không có Thiên Chúa, không có kế hoạch định sẵn và cũng không có sự sống sau khi chết.
 
 75
 00:10:04,490 --> 00:10:08,600
-Đó là những điều trường học dạy các bạn.
+Vậy đó là những điều các bạn được dạy ở trường.
 
 76
 00:10:09,700 --> 00:10:16,510
-Nếu hiểu và thấm nhuần các học thuyết ấy, các bạn sẽ có cơ hội tiến xa trong trường học.
+Nếu hiểu và tiếp thu được các học thuyết đó thì các bạn có thể tiến xa ở trường.
 
 77
 00:10:14,540 --> 00:10:19,690
-Các bạn còn có cơ hội tiến xa trong giới học thuật và cộng đồng khoa học.
+Và các bạn còn có thể tiến xa trong giới học thuật lẫn cộng đồng khoa học.
 
 78
 00:10:24,410 --> 00:10:31,800
-Giả sử các bạn không tin những điều ấy và bác bỏ các nguyên lý đó dưới bất kỳ hình thức nào.
+Giả sử các bạn không tin những điều đó và bác bỏ các nguyên lý ấy dưới bất cứ hình thức nào.
 
 79
 00:10:29,250 --> 00:10:35,190
-Khi ấy, các bạn sẽ bị xa lánh, bị gạt ra ngoài, thậm chí bị gọi là đồ ngốc.
+Thì khi ấy, các bạn sẽ bị xa lánh, bị gạt ra ngoài, thậm chí bị gọi là đồ ngốc chẳng hạn.
 
 80
 00:10:38,610 --> 00:10:42,930
-Đó là điều mà đa số mọi người tin.
+Vậy đó là điều mà đa số mọi người tin.
 
 81
 00:10:40,770 --> 00:10:48,310
-Và đó là lý do họ khó hiểu được Kabbalah.
+Và chính vì thế mà họ khó hiểu được Kabbalah.
 
 82
 00:10:45,950 --> 00:10:54,550
-Điều tôi muốn cho các bạn thấy trong suốt khóa học này là giới tinh hoa thực ra không tin những điều ấy.
+Điều tôi muốn cho các bạn thấy, điều tôi sẽ chỉ ra suốt khóa này, là giới tinh hoa thật ra không tin những điều đó.
 
 83
 00:10:57,340 --> 00:11:06,410
-Những học thuyết này được dạy ở trường và cũng là điều kiện để thăng tiến trong hệ thống thứ bậc.
+Ở trường, các bạn được dạy những điều ấy, và còn phải biết các học thuyết đó mới có thể thăng tiến.
 
 84
 00:11:04,090 --> 00:11:09,360
-Thế nhưng những người thực sự nắm quyền trên thế giới lại không tin vào bất cứ điều nào trong số đó.
+Thế nhưng những người nắm quyền, những người thực sự có quyền lực trên thế giới, lại chẳng tin chút nào.
 
 85
 00:11:12,380 --> 00:11:19,220
-Thực ra họ tin điều hoàn toàn ngược lại.
+Thật ra, họ tin điều hoàn toàn ngược lại.
 
 86
 00:11:16,630 --> 00:11:25,870
-Với họ, vũ trụ có ý thức, có chủ đích và mang bản chất tâm linh.
+Với họ thì vũ trụ có ý thức, có chủ đích và có tính tâm linh.
 
 87
 00:11:27,000 --> 00:11:35,090
-Hệ tư tưởng họ dùng để hiểu cách vũ trụ vận hành có tên là Kabbalah.
+Và hệ tư tưởng mà họ dùng để hiểu vũ trụ vận hành ra sao có tên là Kabbalah.
 
 88
 00:11:36,670 --> 00:11:41,830
-Đó chính là nội dung chúng ta sẽ học trong suốt khóa này.
+Và đó chính là điều chúng ta sẽ học trong suốt khóa này.
 
 89
 00:11:44,650 --> 00:11:51,190
-Một trong những câu hỏi chính của khóa học liên quan đến cách hiểu về vũ trụ.
+Và một trong những câu hỏi chính mà ta sẽ bàn trong khóa này là về cách hiểu vũ trụ.
 
 90
 00:11:48,860 --> 00:11:56,750
-Vì sao ta được dạy cách hiểu vũ trụ theo quan điểm duy vật, còn giới tinh hoa lại hiểu rằng Kabbalah chi phối vũ trụ?
+Tại sao ta được dạy nhìn vũ trụ theo quan điểm duy vật, còn giới tinh hoa lại hiểu rằng Kabbalah chi phối vũ trụ?
 
 91
 00:11:58,530 --> 00:12:04,850
-Vì sao lại có sự khác biệt ấy?
+Tại sao lại có sự khác biệt như vậy?
 
 92
 00:12:02,480 --> 00:12:12,600
-Đó là một bí ẩn lớn và là câu hỏi chúng ta sẽ theo đuổi trong suốt khóa học.
+Vậy đây là một bí ẩn lớn, và cũng là câu hỏi chúng ta sẽ đi tìm lời giải suốt khóa học.
 
 93
 00:12:10,150 --> 00:12:18,780
-Năm nay chúng ta sẽ xem xét ba câu hỏi chủ đạo.
+Vậy năm nay, chúng ta sẽ xoay quanh ba câu hỏi chính.
 
 94
 00:12:14,980 --> 00:12:21,520
@@ -376,7 +376,7 @@ Thứ nhất, Kabbalah bắt nguồn từ đâu?
 
 95
 00:12:23,370 --> 00:12:29,320
-Thứ hai, Kabbalah định hình quyền lực và thẩm quyền trong xã hội chúng ta như thế nào?
+Thứ hai, Kabbalah định hình quyền lực và thẩm quyền trong xã hội chúng ta ra sao?
 
 96
 00:12:30,100 --> 00:12:35,490
@@ -384,7 +384,7 @@ Và thứ ba, Kabbalah đang dẫn chúng ta đến đâu?
 
 97
 00:12:38,230 --> 00:12:45,680
-Đó là ba câu hỏi chúng ta sẽ xem xét suốt khóa học.
+Vậy đó là ba câu hỏi mà chúng ta sẽ tìm hiểu suốt khóa này.
 
 98
 00:12:43,140 --> 00:12:49,310
@@ -392,23 +392,23 @@ Kabbalah có nguồn gốc thế nào?
 
 99
 00:12:45,680 --> 00:12:51,620
-Kabbalah định hình thế giới ta đang sống ra sao?
+Kabbalah định hình thế giới mà chúng ta đang sống ra sao?
 
 100
 00:12:49,310 --> 00:12:54,780
-Câu hỏi thứ ba cũng là quan trọng nhất, Kabbalah đang dẫn thế giới về đâu?
+Và câu thứ ba, cũng là câu quan trọng nhất, là Kabbalah đang dẫn thế giới đi về đâu?
 
 101
 00:12:55,220 --> 00:13:04,870
-Nếu giới tinh hoa thật sự tin vào Kabbalah và muốn đưa nó vào thực tế, điều đó có ý nghĩa gì với chúng ta?
+Nếu giới tinh hoa thật sự tin vào Kabbalah và muốn đưa nó vào thực tế thì điều đó có ý nghĩa gì với chúng ta?
 
 102
 00:13:05,090 --> 00:13:17,110
-Tôi sẽ cho các bạn thấy rằng một khi hiểu được tất cả những điều ấy, ta sẽ hiểu rõ hơn những bí ẩn lớn và thách thức lớn mà ta đang đối mặt.
+Và tôi sẽ chỉ cho các bạn thấy, hiểu được tất cả điều đó thì ta sẽ hiểu rõ hơn những bí ẩn lớn, hay những thách thức lớn, mà ta đang gặp.
 
 103
 00:13:20,250 --> 00:13:27,950
-Chẳng hạn như trí tuệ nhân tạo, vì sao thế giới có chiến tranh và vì sao Donald Trump lại trở thành một nhân vật lịch sử như thế.
+Chẳng hạn như trí tuệ nhân tạo, vì sao thế giới có chiến tranh, và vì sao Donald Trump lại là một nhân vật lịch sử như thế.
 
 104
 00:13:28,070 --> 00:13:31,800
@@ -416,19 +416,19 @@ Các bạn hiểu ý tôi chứ?
 
 105
 00:13:32,860 --> 00:13:42,240
-Bây giờ tôi muốn giới thiệu bốn học thuyết lớn làm nền tảng cho tư duy hiện đại và chỉ ra vì sao chúng có vấn đề.
+Vậy bây giờ tôi muốn nói với các bạn về bốn học thuyết lớn làm nền cho tư duy hiện đại và vì sao chúng có vấn đề.
 
 106
 00:13:42,960 --> 00:13:51,250
-Hãy bắt đầu với thuyết Vụ Nổ Lớn.
+Ta bắt đầu với thuyết Vụ Nổ Lớn nhé.
 
 107
 00:13:48,720 --> 00:13:53,540
-Ý tưởng của thuyết Vụ Nổ Lớn là thế này.
+Dĩ nhiên, ý tưởng của thuyết Vụ Nổ Lớn là thế này.
 
 108
 00:13:51,250 --> 00:14:04,910
-Vào thuở ban đầu, tất cả mọi thứ, toàn bộ vũ trụ, chỉ là một khối cầu năng lượng.
+Lúc ban đầu, mọi thứ, tức là toàn bộ vũ trụ, chỉ là một khối cầu năng lượng.
 
 109
 00:14:00,480 --> 00:14:04,910
@@ -436,27 +436,27 @@ Cả vũ trụ nằm gọn trong khối cầu năng lượng đó.
 
 110
 00:14:05,170 --> 00:14:14,630
-Rồi đột nhiên, vì một lý do chưa rõ, khối cầu phát nổ trong Vụ Nổ Lớn và giãn nở khắp vũ trụ.
+Và rồi đột nhiên, chẳng rõ vì sao, khối cầu phát nổ trong Vụ Nổ Lớn và giãn nở khắp vũ trụ.
 
 111
 00:14:16,690 --> 00:14:23,320
-Như các bạn đã biết, thuyết Vụ Nổ Lớn dựa trên thuyết tương đối của Einstein.
+Và như các bạn biết, thuyết Vụ Nổ Lớn dựa trên thuyết tương đối của Einstein.
 
 112
 00:14:21,360 --> 00:14:26,110
-Theo thuyết này, không-thời gian có độ cong.
+Theo thuyết này thì không-thời gian có độ cong.
 
 113
 00:14:28,070 --> 00:14:36,930
-Nếu chấp nhận độ cong của không-thời gian, các bạn cũng chấp nhận rằng về căn bản, vũ trụ có bản chất toán học và có cấu trúc.
+Nếu tin không-thời gian có độ cong thì các bạn cũng tin rằng xét cho cùng, vũ trụ có cấu trúc và bản chất toán học.
 
 114
 00:14:39,020 --> 00:14:47,020
-Vũ trụ tuân theo những quy luật toán học chi phối cách nó vận hành.
+Và vũ trụ tuân theo những quy luật toán học quyết định nó vận hành ra sao.
 
 115
 00:14:45,490 --> 00:14:50,480
-Những quy luật này cũng giúp ta dự báo vũ trụ sẽ biến đổi ra sao theo thời gian.
+Và cũng nhờ những quy luật đó mà ta dự báo được vũ trụ sẽ biến đổi thế nào theo thời gian.
 
 116
 00:14:51,210 --> 00:14:56,150
@@ -468,103 +468,103 @@ Nhưng học thuyết này có rất nhiều vấn đề.
 
 118
 00:15:03,430 --> 00:15:11,770
-Trước hết, thật khó hình dung làm sao toàn bộ vũ trụ lại từng thu gọn trong một khối cầu duy nhất ở một thời điểm nào đó.
+Trước hết, rất khó mà hình dung có lúc cả vũ trụ chỉ là một khối cầu duy nhất.
 
 119
 00:15:12,240 --> 00:15:23,140
-Hãy nghĩ xem vũ trụ rộng lớn đến đâu, vậy mà vào thuở ban đầu, nó chỉ là một khối cầu năng lượng.
+Các bạn thử nghĩ xem, vũ trụ rộng đến thế, vậy mà lúc ban đầu nó chỉ là một khối cầu năng lượng.
 
 120
 00:15:20,540 --> 00:15:27,670
-Điều đó có thể đúng, nhưng chúng ta rất khó hình dung.
+Có thể điều đó đúng, nhưng ta rất khó mà hiểu được.
 
 121
 00:15:24,970 --> 00:15:32,820
-Nhưng một vấn đề lớn hơn nữa là khái niệm năng lượng tối.
+Nhưng còn một vấn đề lớn hơn nữa, đó là cái gọi là năng lượng tối.
 
 122
 00:15:30,650 --> 00:15:37,070
-Xin nhắc lại điều thuyết tương đối của Einstein nói về độ cong của không-thời gian.
+Vậy, xin nhắc lại điều thuyết tương đối của Einstein nói về độ cong của không-thời gian.
 
 123
 00:15:35,010 --> 00:15:44,090
-Độ cong ấy có nghĩa là vũ trụ tuân theo những quy luật toán học bất biến.
+Không-thời gian cong thì có nghĩa là vũ trụ tuân theo những quy luật toán học bất biến.
 
 124
 00:15:42,030 --> 00:15:50,510
-Nếu vũ trụ thực sự khởi đầu bằng Vụ Nổ Lớn, nó phải giãn nở tuyến tính hoặc theo một hằng số toán học.
+Nếu vũ trụ thật sự khởi đầu bằng Vụ Nổ Lớn thì nó phải giãn nở tuyến tính hoặc theo một hằng số toán học.
 
 125
 00:15:48,330 --> 00:15:55,450
-Phải có những quy tắc và quy luật toán học chi phối sự giãn nở của vũ trụ.
+Phải có những quy tắc và quy luật toán học chi phối việc vũ trụ giãn nở như thế nào.
 
 126
 00:15:55,880 --> 00:16:04,540
-Chúng ta đem đo sự giãn nở của vũ trụ và xem các phần khác nhau trong đó chuyển động ra sao.
+Khi thật sự đo độ giãn nở của vũ trụ, ta cũng xem các phần khác nhau trong đó chuyển động ra sao.
 
 127
 00:16:02,570 --> 00:16:11,120
-Ta nhận ra rằng thực ra chẳng có quy luật hay công thức toán học nào cho biết những phần ấy lẽ ra phải chuyển động thế nào.
+Và ta thấy thật ra chẳng có quy luật hay công thức toán học nào cho biết những phần đó lẽ ra phải chuyển động thế nào.
 
 128
 00:16:14,240 --> 00:16:21,200
-Thuyết Vụ Nổ Lớn có những lỗ hổng rất lớn.
+Vậy thuyết Vụ Nổ Lớn có những lỗ hổng rất lớn.
 
 129
 00:16:18,910 --> 00:16:28,360
-Thế là ta nghĩ ra thuật ngữ «năng lượng tối» để cố che đi chuyện mình chẳng mấy hài lòng với học thuyết ấy.
+Thế là ta nghĩ ra cụm từ «năng lượng tối» để cố che đi chuyện mình thật ra không ưng học thuyết đó lắm.
 
 130
 00:16:25,870 --> 00:16:30,960
-Nó chẳng giải thích được bao nhiêu, mà chúng ta lại quá ngại nghĩ ra một học thuyết khác.
+Nó chẳng giải thích được mấy, và ta thì quá lười nghĩ ra cách giải thích khác.
 
 131
 00:16:31,470 --> 00:16:38,240
-Vấn đề lớn là thuyết Vụ Nổ Lớn thực ra không thỏa đáng.
+Vậy vấn đề lớn là thuyết Vụ Nổ Lớn thật ra không ổn.
 
 132
 00:16:35,700 --> 00:16:42,050
-Vậy tại sao đây lại là học thuyết duy nhất đang tồn tại?
+Và tại sao đây lại là học thuyết duy nhất đang tồn tại?
 
 133
 00:16:39,780 --> 00:16:50,960
-Các nhà khoa học cố hết sức nghĩ ra những khái niệm vô lý như năng lượng tối để giải thích cho qua những điểm mâu thuẫn trong học thuyết ấy.
+Và các nhà khoa học thì cố hết sức nghĩ ra những khái niệm vô lý như năng lượng tối để giải thích cho qua những chỗ mâu thuẫn trong học thuyết đó.
 
 134
 00:16:49,790 --> 00:16:54,640
-Đó là thuyết Vụ Nổ Lớn.
+Vậy đó là thuyết Vụ Nổ Lớn.
 
 135
 00:16:50,960 --> 00:16:54,640
-Tiếp theo là học thuyết Darwin.
+Rồi đến học thuyết Darwin.
 
 136
 00:16:54,650 --> 00:17:03,190
-Học thuyết Darwin chắc chắn là lý thuyết thành công nhất trong lịch sử nhân loại.
+Và học thuyết Darwin chắc chắn là lý thuyết thành công nhất trong lịch sử nhân loại.
 
 137
 00:17:03,190 --> 00:17:09,880
-Cốt lõi của học thuyết Darwin, như các bạn đã biết, là thuyết chọn lọc tự nhiên.
+Và ý chính của học thuyết Darwin, dĩ nhiên, là chọn lọc tự nhiên.
 
 138
 00:17:07,890 --> 00:17:12,300
-Các gen cạnh tranh với nhau.
+Trong quá trình đó, các gen cạnh tranh với nhau.
 
 139
 00:17:09,880 --> 00:17:15,410
-Cuối cùng, những gen tốt nhất, tức thích nghi tốt nhất, sẽ thắng các gen kém thích nghi hơn.
+Và cuối cùng, những gen tốt nhất, hay thích nghi tốt nhất, sẽ thắng những gen kém thích nghi hơn.
 
 140
 00:17:15,710 --> 00:17:21,500
-Nhờ đó, ta giải thích được cơ thể mình đã tiến hóa ra sao, phải không?
+Và nhờ vậy ta giải thích được cơ thể mình đã tiến hóa ra sao, phải không?
 
 141
 00:17:21,650 --> 00:17:26,760
-Vậy chúng ta đã tiến hóa từ vượn thành nhiều loài người khác nhau.
+Vậy là từ vượn, chúng ta đã tiến hóa thành nhiều loài người khác nhau.
 
 142
 00:17:27,300 --> 00:17:31,530
-Giờ ta đang sống trong thời của Homo sapiens.
+Và giờ là thời Homo sapiens.
 
 143
 00:17:29,290 --> 00:17:34,270
@@ -572,31 +572,31 @@ Giờ ta đang sống trong thời của Homo sapiens.
 
 144
 00:17:37,130 --> 00:17:44,280
-Xin nhắc lại, đây là một học thuyết cực kỳ mạnh, đơn giản và thuyết phục.
+Và tôi nhắc lại, đây là một học thuyết cực kỳ mạnh, đơn giản và thuyết phục.
 
 145
 00:17:41,750 --> 00:17:46,310
-Nhưng nó bỏ qua một câu hỏi căn bản.
+Nhưng có một câu hỏi căn bản mà nó bỏ qua.
 
 146
 00:17:44,280 --> 00:17:49,470
-Nếu cơ thể ta có nguồn gốc từ vượn, thì tâm trí ta từ đâu mà có?
+Nếu cơ thể ta bắt nguồn từ vượn, thì tâm trí ta từ đâu mà có?
 
 147
 00:17:51,160 --> 00:17:55,830
-Ý thức của chúng ta từ đâu mà có?
+Còn ý thức của chúng ta từ đâu mà có?
 
 148
 00:17:53,280 --> 00:18:02,140
-Đó là câu hỏi căn bản mà học thuyết Darwin không thể trả lời.
+Đấy là câu hỏi căn bản mà học thuyết Darwin không thể trả lời.
 
 149
 00:17:58,470 --> 00:18:05,520
-Các bạn thử so vượn với người.
+Vậy các bạn thử nhìn vượn và người mà xem.
 
 150
 00:18:02,140 --> 00:18:08,540
-ADN giống nhau tới chín mươi chín phẩy chín chín phần trăm.
+ADN của hai bên giống nhau tới chín mươi chín phẩy chín chín phần trăm.
 
 151
 00:18:05,520 --> 00:18:08,540
@@ -604,7 +604,7 @@ Hai bên rất giống nhau.
 
 152
 00:18:08,900 --> 00:18:16,280
-Vậy mà có một điều về những khả năng tuyệt vời của con người mà ta không giải thích được.
+Nhưng có một điều về những khả năng tuyệt vời của con người mà ta không giải thích được.
 
 153
 00:18:13,760 --> 00:18:19,700
@@ -612,19 +612,19 @@ Vì sao con người có thể sáng tạo, tưởng tượng, hợp tác và đ
 
 154
 00:18:22,820 --> 00:18:30,980
-Vì sao khoảng cách giữa vượn và người về mặt vật chất lại rất nhỏ, còn khoảng cách về năng lực trí tuệ thì rất lớn?
+Vì sao xét về vật chất, vượn và người chỉ cách nhau rất ít, mà về năng lực trí tuệ thì lại cách nhau xa đến thế?
 
 155
 00:18:31,730 --> 00:18:38,880
-Vậy ý thức là một câu hỏi lớn mà học thuyết Darwin không bao giờ giải đáp được.
+Vậy nên ý thức là một câu hỏi lớn mà học thuyết Darwin không bao giờ trả lời được.
 
 156
 00:18:39,680 --> 00:18:46,020
-Và phản ứng của phần lớn các nhà khoa học chỉ đơn giản là bỏ qua vấn đề này.
+Và phản ứng của phần lớn các nhà khoa học là cứ bỏ qua câu hỏi ấy.
 
 157
 00:18:49,710 --> 00:18:58,340
-Họ gọi đó là «vấn đề nan giải của ý thức», vì họ thậm chí không biết phải bắt đầu trả lời từ đâu.
+Họ gọi đó là «vấn đề nan giải của ý thức», vì họ còn chẳng biết phải bắt đầu trả lời từ đâu.
 
 158
 00:18:56,280 --> 00:19:01,690
@@ -636,11 +636,11 @@ Và những suy nghĩ của chúng ta từ đâu mà đến?
 
 160
 00:19:02,150 --> 00:19:09,340
-Đó là phần về học thuyết Darwin.
+Vậy đó là học thuyết Darwin.
 
 161
 00:19:05,770 --> 00:19:13,540
-Tiếp theo là lý thuyết của Marx.
+Rồi đến lý thuyết của Marx.
 
 162
 00:19:19,940 --> 00:19:23,870
@@ -652,7 +652,7 @@ Hay còn gọi là phép biện chứng duy vật.
 
 164
 00:19:29,770 --> 00:19:35,640
-Ý chính là lịch sử do đấu tranh giai cấp định hình.
+Nhưng ý chính ở đây là đấu tranh giai cấp định hình lịch sử.
 
 165
 00:19:37,960 --> 00:19:42,140
@@ -660,83 +660,83 @@ Hay còn gọi là phép biện chứng duy vật.
 
 166
 00:19:43,440 --> 00:19:46,960
-Đây là một tiến trình tuyến tính.
+Và đó là một tiến trình tuyến tính.
 
 167
 00:19:49,610 --> 00:19:55,800
-Nghĩa là lịch sử dường như tiến tới lý trí, chân lý và sự tiến bộ.
+Nghĩa là lịch sử có vẻ cứ tiến dần về phía lý trí, chân lý và sự tiến bộ.
 
 168
 00:19:56,360 --> 00:20:05,470
-Có lẽ ta bắt đầu từ chế độ bộ lạc, rồi chuyển sang chế độ nô lệ, sau đó đến chế độ phong kiến.
+Có lẽ ban đầu là chế độ bộ lạc, rồi đến chế độ nô lệ, rồi đến chế độ phong kiến.
 
 169
 00:20:03,450 --> 00:20:09,550
-Ta đang sống trong thời kỳ tư bản chủ nghĩa.
+Bây giờ ta đang ở thời kỳ tư bản chủ nghĩa.
 
 170
 00:20:05,470 --> 00:20:09,550
-Thời kỳ này sẽ dẫn đến sự ra đời của chủ nghĩa xã hội.
+Và từ đó, chủ nghĩa xã hội sẽ ra đời.
 
 171
 00:20:10,950 --> 00:20:16,760
-Vậy Marx hiểu lịch sử như một tiến trình rất tất định và hết sức tuyến tính.
+Vậy Marx nhìn lịch sử như một tiến trình rất tất định và rất tuyến tính.
 
 172
 00:20:19,870 --> 00:20:25,440
-Bản thân chủ nghĩa Marx đã bị gạt khỏi dòng tư tưởng chính thống.
+Bản thân chủ nghĩa Marx thì đã bị gạt ra khỏi dòng tư tưởng chính thống.
 
 173
 00:20:29,160 --> 00:20:36,550
-Dù vậy, quan niệm cơ bản của Marx rằng lịch sử tiến bộ theo đường thẳng vẫn được dạy trong trường học ngày nay.
+Vậy mà cách hiểu cơ bản của Marx, rằng lịch sử cứ tiến lên theo đường thẳng, đến nay vẫn được dạy ở trường.
 
 174
 00:20:38,900 --> 00:20:44,010
-Xin nhắc lại, cách nhìn này có rất nhiều vấn đề.
+Và tôi nhắc lại, cách nhìn đó có rất nhiều vấn đề.
 
 175
 00:20:44,660 --> 00:20:50,550
-Dĩ nhiên, vấn đề chính là ông bỏ qua vai trò của tôn giáo.
+Vấn đề chính, dĩ nhiên, là ông bỏ qua vai trò của tôn giáo.
 
 176
 00:20:53,250 --> 00:20:59,260
-Cách hiểu của ông cũng bỏ qua sự khác biệt giữa các nền văn hóa.
+Và ông cũng không tính đến các nền văn hóa khác nhau.
 
 177
 00:20:59,310 --> 00:21:09,170
-Cách lý giải ấy thực chất chỉ giải thích được văn hóa phương Tây, còn những nền văn hóa khác, như Trung Hoa, thì không.
+Cách lý giải ấy thật ra chỉ giải thích được văn hóa phương Tây, còn những nền văn hóa khác, như Trung Hoa, thì không.
 
 178
 00:21:06,810 --> 00:21:14,350
-Theo cách nhìn ấy, cuối cùng mọi nền văn hóa đều sẽ trở nên giống văn hóa phương Tây.
+Theo cách nhìn đó, rồi cuối cùng nền văn hóa nào cũng sẽ trở nên giống phương Tây.
 
 179
 00:21:12,680 --> 00:21:20,310
-Vì vậy, đây là một cách hiểu lịch sử mang nặng định kiến chủng tộc và sự phân biệt đối xử.
+Vậy đây là cách hiểu lịch sử mang nặng định kiến chủng tộc và sự phân biệt đối xử.
 
 180
 00:21:17,830 --> 00:21:26,250
-Đồng thời, nó lại trở thành cách lý giải chủ đạo về diễn tiến của lịch sử.
+Ấy vậy mà người ta lại chủ yếu dùng nó để giải thích lịch sử diễn ra thế nào.
 
 181
 00:21:24,240 --> 00:21:30,510
-Nếu đã xem loạt bài của tôi về văn minh, các bạn hẳn còn nhớ chuyện này.
+Và nếu đã xem loạt bài về văn minh của tôi, hẳn các bạn vẫn còn nhớ chuyện này.
 
 182
 00:21:28,230 --> 00:21:36,660
-Tôi từng bác bỏ khá nhiều điểm trong cách Marx lý giải lịch sử.
+Tôi đã bác bỏ khá nhiều điểm trong cách Marx lý giải lịch sử.
 
 183
 00:21:34,600 --> 00:21:42,010
-Lý thuyết chủ đạo cuối cùng tôi muốn nói tới là lý thuyết về ý thức của Sigmund Freud.
+Bây giờ đến lý thuyết chủ đạo cuối cùng, tức lý thuyết về ý thức của Sigmund Freud.
 
 184
 00:21:44,580 --> 00:21:50,930
-Trước Sigmund Freud, người ta cho rằng cá nhân không quan trọng.
+Và trước Sigmund Freud, người ta cho rằng cá nhân không thực sự quan trọng.
 
 185
 00:21:51,330 --> 00:21:58,690
-Điều quan trọng là các nhóm xã hội.
+Các nhóm xã hội mới quan trọng.
 
 186
 00:21:54,600 --> 00:22:00,830
@@ -744,19 +744,19 @@ Các bạn chịu ảnh hưởng của môi trường xã hội quanh mình.
 
 187
 00:21:58,690 --> 00:22:08,320
-Cách suy nghĩ và hành xử của các bạn phụ thuộc vào việc bạn bè và gia đình các bạn là ai.
+Các bạn nghĩ và hành xử ra sao là do các bạn chơi với ai và có một gia đình thế nào.
 
 188
 00:22:06,230 --> 00:22:10,940
-Đó đơn giản là cách trực quan nhất để hiểu hành vi của chúng ta.
+Đó đơn giản là cách trực quan nhất để hiểu cách chúng ta hành xử.
 
 189
 00:22:11,570 --> 00:22:18,180
-Tính cách mạng trong quan điểm của Freud nằm ở chỗ này.
+Còn ở Freud, điều mang tính cách mạng nằm ở đây.
 
 190
 00:22:14,010 --> 00:22:22,330
-Ông cho rằng chỉ cá nhân mới quan trọng.
+Ông nói chỉ cá nhân mới quan trọng.
 
 191
 00:22:18,180 --> 00:22:22,330
@@ -768,27 +768,27 @@ Xã hội cũng ảnh hưởng đến cá nhân ấy.
 
 193
 00:22:24,940 --> 00:22:32,140
-Nhưng sau đó, chính trong cá nhân ấy, những ký ức này được khắc sâu.
+Nhưng rồi những ký ức này in sâu vào chính cá nhân đó.
 
 194
 00:22:29,740 --> 00:22:37,180
-Nếu tác động được vào những ký ức ấy hoặc thay đổi được chúng, các bạn cũng có thể thay đổi cá nhân đó.
+Và nếu các bạn tác động hay thay đổi được những ký ức đó, thì cũng thay đổi được cá nhân ấy, phải không?
 
 195
 00:22:34,630 --> 00:22:40,690
-Vậy về cơ bản, Freud đem đến cho chúng ta khái niệm về cá nhân hiện đại.
+Vậy về cơ bản, Freud cho chúng ta khái niệm về cá nhân hiện đại.
 
 196
 00:22:41,430 --> 00:22:48,180
-Ý ở đây là cá nhân hiện đại tự thân đã là cả một vũ trụ có ý thức.
+Và ý ở đây là mỗi cá nhân hiện đại tự thân đã là một vũ trụ có ý thức.
 
 197
 00:22:49,340 --> 00:22:56,220
-Còn những gì nằm bên ngoài cá nhân ấy thì thực sự chẳng quan trọng.
+Còn những gì bên ngoài cá nhân đó thì không thật sự quan trọng.
 
 198
 00:22:56,220 --> 00:23:02,570
-Đó là bốn lý thuyết đột phá.
+Vậy, đó là bốn lý thuyết đột phá.
 
 199
 00:22:58,520 --> 00:23:07,050
@@ -796,11 +796,11 @@ Chúng đã trở thành nền tảng của thời hiện đại.
 
 200
 00:23:02,570 --> 00:23:07,050
-Bây giờ, tôi muốn chỉ cho các bạn thấy một điều.
+Và bây giờ, tôi muốn chỉ cho các bạn thấy một điều.
 
 201
 00:23:08,170 --> 00:23:15,500
-Xét theo diễn tiến lịch sử, cả bốn lý thuyết ấy đều khá khác thường.
+Xét cách chúng phát triển trong lịch sử, cả bốn lý thuyết đều khá lạ.
 
 202
 00:23:15,490 --> 00:23:23,460
@@ -808,35 +808,35 @@ Xét theo diễn tiến lịch sử, cả bốn lý thuyết ấy đều khá kh
 
 203
 00:23:23,470 --> 00:23:29,840
-Đây là một văn bản nền tảng nếu các bạn nghiên cứu lịch sử khoa học.
+Và nếu các bạn nghiên cứu lịch sử khoa học, đây là một cuốn sách nền tảng.
 
 204
 00:23:31,050 --> 00:23:39,570
-Theo Kuhn, điều thúc đẩy các cuộc cách mạng khoa học cũng thúc đẩy những đột phá trong ý thức con người.
+Theo Kuhn, cùng một điều thúc đẩy cả các cuộc cách mạng khoa học lẫn những đột phá trong ý thức con người.
 
 205
 00:23:35,850 --> 00:23:39,570
-Đó là sự thay đổi hệ hình tư duy.
+Đó là khi hệ hình tư duy thay đổi.
 
 206
 00:23:47,080 --> 00:23:54,430
-Nghĩa là khi có người đưa ra một lý thuyết mới, giới chính thống thường bác bỏ nó.
+Nghĩa là mỗi khi có người đưa ra một lý thuyết mới, giới chính thống thường bác bỏ nó.
 
 207
 00:23:55,930 --> 00:24:04,180
-Chỉ sau nhiều thập kỷ, thậm chí nhiều thế kỷ tích lũy bằng chứng, một hệ hình mới có thể thay đổi nhận thức của công chúng.
+Và chỉ sau nhiều thập kỷ, thậm chí hàng thế kỷ tích lũy bằng chứng, một hệ hình mới có thể thay đổi nhận thức của công chúng.
 
 208
 00:24:07,920 --> 00:24:15,690
-Ví dụ phổ biến nhất, hay cơ bản nhất, là thuyết nhật tâm về Hệ Mặt Trời.
+Và ví dụ phổ biến nhất, hay cơ bản nhất, là thuyết nhật tâm về Hệ Mặt Trời.
 
 209
 00:24:19,070 --> 00:24:26,380
-Trước kia, phần lớn các nhà khoa học và phần lớn các học giả tin rằng Hệ Mặt Trời vận hành theo thuyết địa tâm.
+Trước đó, đa số các nhà khoa học, đa số học giả đều tin vào mô hình địa tâm của Hệ Mặt Trời.
 
 210
 00:24:23,920 --> 00:24:28,940
-Nghĩa là họ cho rằng Trái Đất nằm ở trung tâm vũ trụ.
+Tức là họ cho rằng Trái Đất nằm ở trung tâm vũ trụ.
 
 211
 00:24:30,410 --> 00:24:38,080
@@ -844,7 +844,7 @@ Phải mất một trăm hai mươi năm các nhà khoa học mới chứng minh
 
 212
 00:24:38,080 --> 00:24:44,140
-Theo Thomas Kuhn, đó là cách đổi mới diễn ra trong khoa học.
+Và theo Thomas Kuhn, đổi mới trong khoa học diễn ra như thế đấy.
 
 213
 00:24:44,700 --> 00:24:52,170
@@ -852,11 +852,11 @@ Theo Thomas Kuhn, đó là cách đổi mới diễn ra trong khoa học.
 
 214
 00:24:50,700 --> 00:24:56,400
-Cần thời gian để các nhà khoa học thế hệ cũ qua đời.
+Ta phải đợi các nhà khoa học thế hệ cũ qua đời.
 
 215
 00:24:54,460 --> 00:25:02,590
-Thế hệ mới khi ấy mới có thể đưa ra những ý tưởng mới.
+Sau đó thế hệ nhà khoa học tiếp theo mới có thể đưa ra những ý tưởng mới.
 
 216
 00:24:59,600 --> 00:25:06,590
@@ -864,51 +864,51 @@ Thế hệ mới khi ấy mới có thể đưa ra những ý tưởng mới.
 
 217
 00:25:02,590 --> 00:25:09,130
-Phần lớn giới học thuật hiểu sự tiến bộ của khoa học theo cách ấy.
+Và phần lớn giới học thuật hiểu sự tiến bộ của khoa học theo cách ấy.
 
 218
 00:25:06,590 --> 00:25:12,120
-Vấn đề nằm ở cả bốn lý thuyết này.
+Nhưng vấn đề nằm ở cả bốn lý thuyết này.
 
 219
 00:25:09,130 --> 00:25:16,220
-Hai thuyết đầu là thuyết Vụ Nổ Lớn và học thuyết Darwin.
+Đó là thuyết Vụ Nổ Lớn và học thuyết Darwin.
 
 220
 00:25:17,910 --> 00:25:22,310
-Hai thuyết còn lại là quan niệm của Marx về lịch sử và lý thuyết của Freud.
+Rồi đến cách Marx hiểu lịch sử và lý thuyết của Freud.
 
 221
 00:25:25,460 --> 00:25:34,550
-Xin nhắc lại, cả bốn đều là những lý thuyết lớn đặt nền tảng cho thời hiện đại.
+Và tôi nhắc lại, cả bốn là những lý thuyết lớn đặt nền tảng cho thời hiện đại.
 
 222
 00:25:32,420 --> 00:25:37,960
-Vậy mà không lý thuyết nào phù hợp với cách Thomas Kuhn hiểu về các cuộc cách mạng khoa học.
+Vậy mà chẳng có lý thuyết nào khớp với cách Thomas Kuhn hiểu về các cuộc cách mạng khoa học.
 
 223
 00:25:39,540 --> 00:25:43,880
-Điều đó thật lạ.
+Và chuyện đó lạ thật đấy.
 
 224
 00:25:41,590 --> 00:25:48,260
-Hãy để tôi chỉ cho các bạn thấy điểm khác biệt của cả bốn lý thuyết này.
+Vậy để tôi chỉ cho các bạn thấy cả bốn lý thuyết này khác ở chỗ nào.
 
 225
 00:25:46,220 --> 00:25:53,720
-Tôi sẽ so chúng với những lý thuyết từng có trong lịch sử nhân loại.
+Ta sẽ so chúng với những lý thuyết từng có trong lịch sử nhân loại.
 
 226
 00:25:49,890 --> 00:25:53,720
-Thứ nhất, chúng độc nhất vô nhị.
+Trước hết, chúng độc nhất vô nhị.
 
 227
 00:25:58,950 --> 00:26:08,750
-Ý tôi là, hãy nhìn vào những truyền thống khác nhau, từ Ấn Độ giáo, Phật giáo, Kitô giáo cho đến Hy Lạp cổ điển.
+Ý tôi là, các bạn cứ nhìn vào những truyền thống khác nhau, dù là Ấn Độ giáo, Phật giáo, Kitô giáo hay Hy Lạp cổ điển.
 
 228
 00:26:06,640 --> 00:26:15,360
-Khi xét qua các thời đại, các bạn sẽ thấy có những lý thuyết tương tự nhau ở các truyền thống và thời kỳ khác nhau.
+Và nếu nhìn qua nhiều thời đại, các bạn sẽ thấy một số lý thuyết tương tự nhau ở những truyền thống và thời kỳ khác nhau.
 
 229
 00:26:22,780 --> 00:26:28,690
@@ -916,15 +916,15 @@ Nhưng cả bốn lý thuyết này đều chưa có tiền lệ trong lịch s�
 
 230
 00:26:26,690 --> 00:26:32,940
-Các bạn không tìm thấy lý thuyết nào trong số đó ở thời đại hay nơi nào khác.
+Tức là các bạn chẳng tìm thấy lý thuyết nào trong số đó ở nơi nào hay thời nào khác.
 
 231
 00:26:34,030 --> 00:26:39,350
-Điều đó thực sự khác thường.
+Điều đó thật sự khác thường.
 
 232
 00:26:36,180 --> 00:26:41,110
-Đó là điểm thứ nhất, tính độc nhất vô nhị của chúng.
+Điểm thứ nhất là chúng độc nhất vô nhị.
 
 233
 00:26:39,350 --> 00:26:44,030
@@ -932,59 +932,59 @@ Thứ hai, cả bốn đều mang tính cách mạng.
 
 234
 00:26:46,820 --> 00:26:53,900
-Nghĩa là chúng đã đảo lộn tận gốc những quan niệm được chấp nhận rộng rãi đương thời.
+Nghĩa là chúng làm đảo lộn tận gốc cách hiểu phổ biến lúc bấy giờ.
 
 235
 00:26:57,820 --> 00:27:04,210
-Chẳng hạn, học thuyết Darwin có tính cách mạng vì cách Darwin nhìn vai trò của Thiên Chúa.
+Vậy điều làm nên tính cách mạng của học thuyết Darwin là quan điểm của ông về Thiên Chúa.
 
 236
 00:27:01,890 --> 00:27:06,500
-Ông cho rằng Thiên Chúa thực ra không ảnh hưởng nhiều đến thế giới của chúng ta.
+Theo ông, thật ra Thiên Chúa không ảnh hưởng nhiều đến thế giới của chúng ta.
 
 237
 00:27:09,180 --> 00:27:13,760
-Có thể một Đấng Tạo Hóa đã tồn tại.
+Có thể đã có một Đấng Tạo Hóa.
 
 238
 00:27:11,490 --> 00:27:19,490
-Nhưng Ngài đã đặt ra những nguyên tắc và quy luật làm nền cho các cơ chế vận hành bên trong của tự nhiên.
+Nhưng Ngài đã đặt ra những nguyên tắc và quy luật chi phối các cơ chế bên trong của tự nhiên.
 
 239
 00:27:17,660 --> 00:27:26,110
-Ta chỉ cần hiểu những quy luật ấy là sẽ hiểu được tự nhiên vận hành ra sao.
+Và ta chỉ cần hiểu các quy luật đó là sẽ hiểu tự nhiên vận hành ra sao.
 
 240
 00:27:23,410 --> 00:27:28,260
-Ta không cần hiểu kế hoạch của Thiên Chúa.
+Còn kế hoạch của Thiên Chúa thì ta không cần hiểu.
 
 241
 00:27:26,110 --> 00:27:35,200
-Các bạn hãy nhớ rằng thời đó, phần lớn nước Anh và phần lớn thế giới phương Tây đều theo Kitô giáo.
+Trong khi đó, các bạn hãy nhớ rằng phần lớn nước Anh và phần lớn thế giới phương Tây lúc bấy giờ đều theo Kitô giáo.
 
 242
 00:27:32,950 --> 00:27:37,560
-Vì vậy, họ tin Thiên Chúa hiện diện trong đời sống hằng ngày của chúng ta.
+Và vì thế, họ tin Thiên Chúa hiện diện trong đời sống hằng ngày của chúng ta.
 
 243
 00:27:38,590 --> 00:27:45,170
-Darwin công bố thuyết tiến hóa mới này.
+Thế rồi Darwin công bố thuyết tiến hóa mới này.
 
 244
 00:27:43,260 --> 00:27:49,770
-Và chẳng hiểu sao, cuốn Nguồn gốc các loài của ông lập tức trở thành sách bán chạy.
+Và chẳng hiểu vì sao, cuốn Nguồn gốc các loài của ông lập tức thành sách bán chạy.
 
 245
 00:27:47,360 --> 00:27:53,220
-Trong vòng hai mươi năm, thuyết tiến hóa đã được dạy ở các trường tiểu học khắp nước Anh.
+Rồi chỉ trong vòng hai mươi năm, thuyết tiến hóa đã được dạy ở các trường tiểu học khắp nước Anh.
 
 246
 00:27:53,310 --> 00:28:01,070
-Nó trở thành một phần của chương trình giảng dạy chuẩn.
+Nó thành một phần của chương trình giảng dạy chuẩn.
 
 247
 00:27:58,090 --> 00:28:04,000
-Đó là một ý tưởng cách mạng được chấp nhận rất nhanh.
+Một ý tưởng cách mạng mà lại được chấp nhận nhanh đến vậy.
 
 248
 00:28:01,070 --> 00:28:05,890
@@ -992,71 +992,71 @@ Nó trở thành một phần của chương trình giảng dạy chuẩn.
 
 249
 00:28:04,000 --> 00:28:12,220
-Xin nhắc lại, theo lý thuyết của Thomas Kuhn về cấu trúc các cuộc cách mạng khoa học, chuyện đó đáng lẽ không xảy ra.
+Và tôi nhắc lại, theo lý thuyết của Thomas Kuhn về cấu trúc các cuộc cách mạng khoa học, chuyện đó lẽ ra không xảy ra.
 
 250
 00:28:13,530 --> 00:28:22,320
-Lẽ ra thuyết Vụ Nổ Lớn, học thuyết Darwin, lý thuyết lịch sử của Marx và lý thuyết của Freud phải gặp sự phản đối dữ dội.
+Lẽ ra người ta phải phản đối dữ dội thuyết Vụ Nổ Lớn, học thuyết Darwin, lý thuyết lịch sử của Marx và lý thuyết của Freud.
 
 251
 00:28:20,220 --> 00:28:25,290
-Việc chúng được chấp nhận nhanh chóng ngay khi các tác giả còn sống là điều hết sức khác thường.
+Vậy mà các lý thuyết ấy nhanh chóng được chấp nhận lúc các tác giả còn sống, chuyện hết sức khác thường.
 
 252
 00:28:26,390 --> 00:28:31,230
-Xin nhắc lại, chúng vừa độc nhất vô nhị vừa mang tính cách mạng.
+Và tôi nhắc lại, chúng vừa độc nhất vô nhị, vừa mang tính cách mạng.
 
 253
 00:28:31,260 --> 00:28:38,120
-Chúng làm thay đổi tận gốc cách chúng ta hiểu sự việc.
+Chúng thay đổi tận gốc cách chúng ta hiểu sự việc.
 
 254
 00:28:35,780 --> 00:28:45,110
-Không một lý thuyết nào trong số bốn lý thuyết này có tiền lệ trong lịch sử.
+Và cả bốn lý thuyết ấy đều chưa có tiền lệ trong lịch sử.
 
 255
 00:28:41,310 --> 00:28:45,110
-Với chúng ta, đó là một bí ẩn lớn.
+Và với chúng ta, đó là một bí ẩn lớn.
 
 256
 00:28:51,180 --> 00:28:59,140
-Lời giải thích duy nhất mà tôi thấy thực sự có lý là tất cả đã được sắp đặt từ trước.
+Theo tôi, lời giải thích duy nhất thực sự có lý là tất cả đã được sắp đặt từ trước.
 
 257
 00:29:03,350 --> 00:29:15,720
-Bằng cách nào đó, giới tinh hoa đương thời muốn những lý thuyết này được phổ biến.
+Bằng cách nào đó, giới tinh hoa thời ấy muốn những lý thuyết này được phổ biến.
 
 258
 00:29:13,410 --> 00:29:20,550
-Họ muốn che giấu một sự thật mà theo họ, sẽ quá nguy hiểm nếu người dân bình thường hiểu được.
+Họ muốn che đi một sự thật mà họ nghĩ sẽ quá nguy hiểm nếu người dân bình thường hiểu được.
 
 259
 00:29:23,180 --> 00:29:31,830
-Chúng ta sẽ xem xét chính lập luận này trong suốt học kỳ.
+Và đó chính là lập luận chúng ta sẽ xem xét suốt học kỳ này.
 
 260
 00:29:29,840 --> 00:29:37,680
-Vậy để có thêm bằng chứng cho lập luận đó, tôi muốn xem xét hai lý thuyết khác, của Kant và Plato.
+Vậy để có thêm bằng chứng cho lập luận đó, tôi muốn xem xét thêm hai lý thuyết, của Kant và Plato.
 
 261
 00:29:40,500 --> 00:29:47,690
-Kant viết một cuốn sách mang tính cách mạng có tên Phê phán lý tính thuần túy.
+Vậy Kant đã viết một cuốn sách mang tính cách mạng có tên Phê phán lý tính thuần túy.
 
 262
 00:29:45,230 --> 00:29:52,120
-Trong đó, ông lập luận rằng tri giác định hình cấu trúc của vũ trụ, chứ không phải thực tại khách quan.
+Trong cuốn ấy, ông lập luận rằng chính tri giác định hình vũ trụ, chứ không phải thực tại khách quan.
 
 263
 00:29:53,050 --> 00:29:57,510
-Ý của ông là thế này.
+Vậy ý của ông là thế này.
 
 264
 00:29:57,870 --> 00:30:02,380
-Có nhiều thực tại khác nhau.
+Có những thực tại khác nhau.
 
 265
 00:30:02,380 --> 00:30:06,640
-Có những gì Kant gọi là noumena, tức các vật tự thân.
+Có cái mà Kant gọi là noumena, tức những vật tự thân.
 
 266
 00:30:09,410 --> 00:30:14,820
@@ -1064,19 +1064,19 @@ Vậy vật tự thân là gì?
 
 267
 00:30:11,940 --> 00:30:19,120
-Chúng ta không biết, không biết noumena là gì.
+Ta không biết, không biết noumena là gì.
 
 268
 00:30:16,990 --> 00:30:21,340
-Chúng ta không biết sự vật tự thân là gì.
+Ta không biết sự vật tự thân là gì.
 
 269
 00:30:19,120 --> 00:30:24,930
-Chúng ta cũng không biết thực tại khách quan là gì.
+Và ta cũng không biết thực tại khách quan là gì.
 
 270
 00:30:21,340 --> 00:30:24,930
-Ta chỉ biết những gì được gọi là hiện tượng.
+Ta chỉ biết những gì gọi là hiện tượng.
 
 271
 00:30:26,240 --> 00:30:31,170
@@ -1088,7 +1088,7 @@ Vậy não bộ của chúng ta lọc các vật tự thân.
 
 273
 00:30:42,260 --> 00:30:47,910
-Qua thời gian và không gian, ta nhận được các hiện tượng.
+Và nó dùng thời gian và không gian để chuyển chúng thành hiện tượng.
 
 274
 00:30:44,990 --> 00:30:50,630
@@ -1096,7 +1096,7 @@ Các bạn theo kịp chứ?
 
 275
 00:30:47,910 --> 00:30:56,070
-Nghĩa là vũ trụ, hay thực tại, do chúng ta tạo ra bằng trí tưởng tượng.
+Vậy nghĩa là vũ trụ, hay thực tại, do chúng ta tạo ra bằng trí tưởng tượng.
 
 276
 00:30:52,980 --> 00:30:58,770
@@ -1104,7 +1104,7 @@ Nó không tồn tại ngoài trí tưởng tượng của chúng ta.
 
 277
 00:30:56,070 --> 00:31:03,980
-Nói đúng hơn, vũ trụ tồn tại như một vật tự thân, nhưng ta không bao giờ biết được nó thực sự là gì.
+À, tôi nói lại, vũ trụ tồn tại như một vật tự thân, nhưng ta không bao giờ biết nó thật sự là gì.
 
 278
 00:31:01,600 --> 00:31:08,990
@@ -1116,15 +1116,15 @@ Vậy đó là ý đầu tiên tôi muốn các bạn hiểu.
 
 280
 00:31:10,980 --> 00:31:17,840
-Tôi sẽ thường xuyên nhắc lại lý thuyết này trong suốt học kỳ.
+Tôi sẽ còn nhắc đến lý thuyết này nhiều lần trong suốt học kỳ.
 
 281
 00:31:15,300 --> 00:31:21,880
-Các bạn cần hiểu thật rõ Kant muốn nói gì.
+Điều rất quan trọng là các bạn hiểu thật rõ Kant đang nói gì.
 
 282
 00:31:17,840 --> 00:31:26,680
-Về cơ bản, Kant cho rằng tất cả chúng ta đều chủ động tham gia vào thực tại.
+Về cơ bản, Kant nói rằng tất cả chúng ta đều chủ động tham gia vào thực tại.
 
 283
 00:31:26,680 --> 00:31:35,680
@@ -1132,11 +1132,11 @@ Về cơ bản, chính ý thức tạo nên thực tại.
 
 284
 00:31:32,940 --> 00:31:39,900
-Bây giờ tôi muốn chuyển sang Plato.
+Giờ tôi muốn chuyển sang Plato.
 
 285
 00:31:37,430 --> 00:31:47,630
-Plato nổi tiếng với dụ ngôn hang động.
+Và Plato nổi tiếng với dụ ngôn hang động.
 
 286
 00:31:43,460 --> 00:31:50,690
@@ -1144,23 +1144,23 @@ Plato nổi tiếng với dụ ngôn hang động.
 
 287
 00:31:47,630 --> 00:32:01,240
-Hãy tưởng tượng có hàng triệu tù nhân đang ngồi trong một hang động.
+Vậy, các bạn thử hình dung có hàng triệu tù nhân đang ngồi trong một hang động.
 
 288
 00:31:59,080 --> 00:32:03,570
-Trong hang tối đen.
+Trong hang thì tối đen.
 
 289
 00:32:01,240 --> 00:32:08,220
-Họ đang nhìn vào một bức vách.
+Và họ đang nhìn vào một bức vách.
 
 290
 00:32:03,570 --> 00:32:08,220
-Phía sau họ có một ngọn lửa, một ngọn lửa.
+Sau lưng họ có một ngọn lửa, một ngọn lửa.
 
 291
 00:32:11,190 --> 00:32:19,840
-Để kiểm soát dân chúng, giới tinh hoa chiếu những cái bóng lên vách.
+Và để kiểm soát mọi người, giới tinh hoa chiếu những cái bóng lên vách.
 
 292
 00:32:16,100 --> 00:32:19,840
@@ -1172,19 +1172,19 @@ Và đó là một thực tại giả tạo.
 
 294
 00:32:27,640 --> 00:32:33,500
-Nhưng nó giữ cho mọi người ngoan ngoãn nghe lời.
+Nhưng nó khiến mọi người cứ ngoan ngoãn nghe lời.
 
 295
 00:32:31,580 --> 00:32:42,360
-Ngày nọ, vì một lý do nào đó, một tù nhân được tháo xiềng xích và dây trói.
+Rồi một ngày, vì lý do nào đó, một người trong số tù nhân được tháo xiềng xích, được cởi dây trói.
 
 296
 00:32:38,470 --> 00:32:42,360
-Người ấy được phép ra ngoài.
+Anh ta được phép ra ngoài.
 
 297
 00:32:42,430 --> 00:32:48,590
-Người ấy thấy thực tại đúng như nó vốn có.
+Và anh ta thấy thực tại đúng như nó vốn có.
 
 298
 00:32:45,070 --> 00:32:51,340
@@ -1192,7 +1192,7 @@ Người ấy thấy thực tại đúng như nó vốn có.
 
 299
 00:32:51,390 --> 00:32:56,240
-Về cơ bản, đó là điều Plato nói về vũ trụ.
+Và về cơ bản, đó là điều Plato nói về vũ trụ.
 
 300
 00:32:56,800 --> 00:33:01,770
@@ -1208,11 +1208,11 @@ Nhưng đó cũng là một lời dối trá.
 
 303
 00:33:07,220 --> 00:33:13,280
-Giới tinh hoa dạy ta điều ấy và chính họ áp đặt nó lên ta để giữ ta trong xiềng xích của hang động.
+Giới tinh hoa dạy ta điều đó, rồi chính họ áp đặt nó lên ta để giữ ta bị xích trong hang.
 
 304
 00:33:15,470 --> 00:33:24,100
-Nhưng một khi nhận ra vũ trụ có tính tâm linh, có ý thức và có chủ đích, ta được phép bước ra ánh sáng.
+Nhưng một khi chúng ta nhận ra vũ trụ có tính tâm linh, có ý thức và có chủ đích, chúng ta được phép bước ra ánh sáng.
 
 305
 00:33:21,860 --> 00:33:26,650
@@ -1224,35 +1224,35 @@ Chúng ta có thể kết nối lại với ý thức vũ trụ.
 
 307
 00:33:31,710 --> 00:33:35,730
-Chúng ta có thể khơi mở ý thức vũ trụ trong chính mình.
+Và chúng ta có thể khơi mở ý thức vũ trụ trong chính mình.
 
 308
 00:33:41,430 --> 00:33:52,170
-Suốt nhiều thế kỷ, những người theo truyền thống huyền nhiệm đã lập luận rằng về bản chất, vũ trụ có ý thức.
+Suốt nhiều thế kỷ, những người theo truyền thống huyền nhiệm vẫn cho rằng vũ trụ vốn có ý thức.
 
 309
 00:33:49,900 --> 00:33:56,930
-Một lần nữa, hãy nhìn vào Vụ Nổ Lớn, học thuyết Darwin, Marx và Freud.
+Vậy các bạn hãy nhìn lại Vụ Nổ Lớn, học thuyết Darwin, Marx và Freud.
 
 310
 00:33:54,670 --> 00:33:59,720
-Những tư tưởng ấy đều chưa từng có tiền lệ trong lịch sử.
+Các bạn sẽ thấy những tư tưởng ấy đều chưa từng có tiền lệ trong lịch sử.
 
 311
 00:33:59,790 --> 00:34:06,560
-Nhưng hãy nhìn cách truyền thống Plato hiểu về vũ trụ.
+Nhưng các bạn thử xem truyền thống Plato hiểu vũ trụ thế nào.
 
 312
 00:34:04,340 --> 00:34:12,010
-Các bạn sẽ thấy nó khá nhất quán xuyên thời gian và không gian.
+Các bạn sẽ thấy cách hiểu ấy khá nhất quán qua các thời đại và ở nhiều nơi.
 
 313
 00:34:09,160 --> 00:34:14,910
-Để tôi tóm tắt nhanh cho các bạn.
+Để tôi tóm tắt nhanh cho các bạn nghe.
 
 314
 00:34:12,010 --> 00:34:17,270
-Vậy thuở ban đầu, có một cội nguồn.
+Vậy ban đầu có một cội nguồn.
 
 315
 00:34:14,910 --> 00:34:19,900
@@ -1260,27 +1260,27 @@ Các bạn có thể gọi đó là cái Một.
 
 316
 00:34:17,270 --> 00:34:22,890
-Các bạn cũng có thể gọi là monad, tức đơn thể.
+Các bạn cũng có thể gọi nó là monad, tức đơn thể.
 
 317
 00:34:19,900 --> 00:34:25,070
-Plato gọi đó là cái Thiện.
+Còn Plato gọi đó là cái Thiện.
 
 318
 00:34:22,890 --> 00:34:27,650
-Có nhiều tên gọi khác nhau dành cho Thiên Chúa, nhưng đây là điểm khởi đầu.
+Thiên Chúa có nhiều tên gọi, nhưng đây là điểm khởi đầu.
 
 319
 00:34:28,340 --> 00:34:37,880
-Đơn thể ấy, tức cái Thiện, tỏa ra, suy nghĩ và hít thở.
+Và đơn thể ấy, tức cái Thiện, tỏa ra, suy nghĩ và hít thở.
 
 320
 00:34:33,520 --> 00:34:37,880
-Chính qua đó mà đơn thể tạo ra một vũ trụ có ý thức.
+Và chính bằng cách đó, đơn thể tạo ra một vũ trụ có ý thức.
 
 321
 00:34:40,660 --> 00:34:47,670
-Vậy toàn bộ vũ trụ đều dao động.
+Vậy là toàn bộ vũ trụ đều dao động.
 
 322
 00:34:43,530 --> 00:34:50,150
@@ -1288,23 +1288,23 @@ Tất cả đều là năng lượng, tất cả đều là thông tin.
 
 323
 00:34:47,670 --> 00:34:55,460
-Hiển nhiên, mức dao động càng cao, các bạn càng tiến gần sự hoàn hảo, cái bất biến và cái vĩnh cửu.
+Và rõ ràng, mức dao động của các bạn càng cao thì các bạn càng gần sự hoàn hảo, cái bất biến và cái vĩnh cửu.
 
 324
 00:34:55,640 --> 00:35:01,100
-Do đó, các bạn càng mang nhiều tính thần linh.
+Và vì thế, các bạn càng mang nhiều tính thần linh.
 
 325
 00:34:58,660 --> 00:35:06,250
-Và dĩ nhiên, càng xuống thấp, các bạn càng xa những điều ấy.
+Và dĩ nhiên, các bạn càng xuống thấp thì càng xa những điều ấy.
 
 326
 00:35:06,340 --> 00:35:11,690
-Theo Plato, ở phía trên, trên cao ấy, là cõi Ý niệm.
+Và theo Plato, ở phía trên, trên cao ấy, là cõi Ý niệm.
 
 327
 00:35:13,180 --> 00:35:17,930
-Thực ra, đó là sự hoàn hảo.
+Thật ra, đó là sự hoàn hảo.
 
 328
 00:35:15,240 --> 00:35:23,010
@@ -1316,43 +1316,43 @@ Nhưng càng xuống thấp, các bạn càng đi vào thế giới của nhữn
 
 330
 00:35:23,010 --> 00:35:30,700
-Vậy nên mọi thứ dưới này đều là bản mô phỏng.
+Và vì thế, mọi thứ dưới này đều là bản mô phỏng.
 
 331
 00:35:31,140 --> 00:35:36,490
-Đó là cách hiểu về vũ trụ của truyền thống Plato, hay của truyền thống ngộ đạo.
+Vậy đó là cách truyền thống Plato, hay truyền thống ngộ đạo, hiểu về vũ trụ.
 
 332
 00:35:39,400 --> 00:35:46,830
-Và trong khóa học này, tôi sẽ cho các bạn thấy rằng đó chính là cách hiểu đúng về vũ trụ.
+Và trong khóa học này, tôi sẽ cho các bạn thấy đó chính là cách hiểu đúng về vũ trụ.
 
 333
 00:35:51,050 --> 00:35:59,610
-Những học thuyết ở trường, từ thuyết Vụ Nổ Lớn đến tư tưởng của Marx, Darwin và Freud, đều chỉ là những cái bóng.
+Và các học thuyết được dạy ở trường, kể cả Vụ Nổ Lớn, Marx, Darwin và Freud, đều chỉ là những cái bóng.
 
 334
 00:35:57,470 --> 00:36:05,280
-Chúng được dựng lên để ta quên đi cội nguồn đích thực của con người.
+Chúng được dựng lên để con người chúng ta quên cội nguồn thật sự của mình.
 
 335
 00:36:01,850 --> 00:36:05,280
-Chúng cũng được dựng lên để ta quên sức mạnh thật sự của con người.
+Và chúng còn nhằm làm ta quên sức mạnh thật sự của con người.
 
 336
 00:36:11,210 --> 00:36:19,320
-Vậy giới tinh hoa phát triển Kabbalah không chỉ để hiểu vũ trụ thực sự vận hành ra sao.
+Vậy giới tinh hoa phát triển Kabbalah không chỉ để hiểu vũ trụ thực sự vận hành thế nào.
 
 337
 00:36:20,600 --> 00:36:28,440
-Giới tinh hoa còn xây dựng Kabbalah để đánh lừa hoặc thao túng chúng ta.
+Và giới tinh hoa còn tạo ra Kabbalah để đánh lừa hoặc thao túng chúng ta.
 
 338
 00:36:25,250 --> 00:36:32,780
-Mục đích là để chúng ta không nhìn thấy thực tại đích thực.
+Họ làm vậy để chúng ta không nhìn thấy thực tại đích thực.
 
 339
 00:36:30,360 --> 00:36:37,010
-Đó chính là điều chúng ta sẽ tìm hiểu trong suốt khóa học.
+Và đó chính là điều chúng ta sẽ tìm hiểu suốt khóa học này.
 
 340
 00:36:34,760 --> 00:36:41,370
@@ -1360,35 +1360,35 @@ Vậy Kabbalah là gì?
 
 341
 00:36:38,260 --> 00:36:48,620
-Theo Kabbalah, đây chính là bí mật của vũ trụ.
+Vậy theo Kabbalah thì đây chính là bí mật của vũ trụ.
 
 342
 00:36:48,940 --> 00:36:54,110
-Hẳn các bạn đang tự hỏi, đây là gì?
+Và lúc này các bạn tự hỏi, đây là gì?
 
 343
 00:36:51,720 --> 00:36:59,890
-Đây là thứ mà Kabbalah gọi là Cây Sự Sống.
+Đây là hình mà người ta gọi là Cây Sự Sống trong Kabbalah.
 
 344
 00:36:55,430 --> 00:37:03,250
-Cây Sự Sống gồm mười sephiroth, tức mười phương diện của Thiên Chúa.
+Và Cây Sự Sống gồm mười sephiroth, hay mười phương diện của Thiên Chúa.
 
 345
 00:37:07,260 --> 00:37:15,370
-Trong vũ trụ vật chất, nguyên tử hay trường lượng tử là những thành phần cơ bản cấu tạo nên vũ trụ.
+Vậy trong vũ trụ vật chất, nguyên tử hay trường lượng tử là những thành phần cơ bản cấu tạo nên vũ trụ.
 
 346
 00:37:16,630 --> 00:37:22,890
-Các bạn có thể hình dung nguyên tử và trường lượng tử như những fractal.
+Và các bạn có thể hình dung nguyên tử và trường lượng tử như những fractal.
 
 347
 00:37:19,500 --> 00:37:26,690
-Đó là các cấu trúc tự đồng dạng của vũ trụ.
+Đó là những cấu trúc tự đồng dạng của vũ trụ.
 
 348
 00:37:22,890 --> 00:37:31,420
-Còn trong vũ trụ có ý thức, thành phần cơ bản là Cây Sự Sống.
+Còn trong vũ trụ có ý thức thì Cây Sự Sống là thành phần cơ bản.
 
 349
 00:37:29,700 --> 00:37:34,410
@@ -1400,31 +1400,31 @@ Và đây là fractal cấu tạo nên vũ trụ.
 
 351
 00:37:39,820 --> 00:37:50,100
-Đây là sự lưu xuất của Thiên Chúa, là biểu hiện của Thiên Chúa.
+Và đây là cái phát xuất từ Thiên Chúa, là sự biểu hiện của Thiên Chúa.
 
 352
 00:37:48,020 --> 00:37:53,910
-Trong suốt khóa học này, tôi sẽ trình bày lịch sử Kabbalah thật chi tiết.
+Vậy trong suốt khóa học này, tôi sẽ nói thật kỹ về lịch sử Kabbalah.
 
 353
 00:37:55,300 --> 00:38:06,460
-Nhưng bây giờ, để tôi trình bày thật đơn giản cách Kabbalah hiểu về vũ trụ.
+Nhưng bây giờ, để tôi nói thật đơn giản về cách Kabbalah hiểu vũ trụ.
 
 354
 00:38:03,760 --> 00:38:11,780
-Thuở ban đầu, mọi thứ tồn tại, tức toàn bộ vũ trụ, đều là Thiên Chúa, được gọi là Ein Sof, hay Đấng Vô Hạn.
+Vậy thuở ban đầu, mọi thứ tồn tại, tức toàn bộ vũ trụ, đều là Thiên Chúa, được gọi là Ein Sof, hay Đấng Vô Hạn.
 
 355
 00:38:13,680 --> 00:38:19,720
-Toàn thể vũ trụ là sự hoàn hảo.
+Cả vũ trụ là sự hoàn hảo.
 
 356
 00:38:17,550 --> 00:38:25,200
-Đó là điều Plato gọi là cái Thiện, là cái bất biến, cái vĩnh cửu, cái hoàn hảo.
+Đó là cái Plato gọi là cái Thiện, là cái bất biến, cái vĩnh cửu, cái hoàn hảo.
 
 357
 00:38:22,740 --> 00:38:29,440
-Lý do ở đây là một đề tài gây tranh cãi lớn trong giới Kabbalah.
+Còn lý do tại sao thì những người theo Kabbalah tranh cãi với nhau rất nhiều.
 
 358
 00:38:27,190 --> 00:38:34,420
@@ -1432,39 +1432,39 @@ Vì một lý do nào đó, Ein Sof muốn tạo ra vạn vật.
 
 359
 00:38:32,060 --> 00:38:39,750
-Cách duy nhất để tạo ra vạn vật là Ngài phải tự co lại.
+Và cách duy nhất để Ngài tạo ra vạn vật là tự co lại.
 
 360
 00:38:37,030 --> 00:38:42,280
-Như vậy mới có chỗ cho sự sáng tạo.
+Làm vậy mới có chỗ để sáng tạo.
 
 361
 00:38:39,750 --> 00:38:43,780
-Chỗ đó được gọi là khoảng trống.
+Đó là cái mà ta gọi là khoảng trống.
 
 362
 00:38:42,280 --> 00:38:46,140
-Ngài chủ ý tạo khoảng trống ấy.
+Vậy là Ngài chủ ý tạo khoảng trống.
 
 363
 00:38:43,780 --> 00:38:51,360
-Giờ Ngài đã tạo ra một khoảng trống, và cần lấp đầy khoảng trống ấy trở lại.
+Giờ Ngài đã tạo ra một khoảng trống rồi, và Ngài cần lấp đầy nó trở lại.
 
 364
 00:38:49,010 --> 00:38:54,320
-Cách làm là Ngài sẽ mở rộng ra.
+Và cách làm là Ngài sẽ mở rộng ra.
 
 365
 00:38:55,330 --> 00:39:02,600
-Nhưng vấn đề nằm ở chỗ Thiên Chúa mở rộng qua Cây Sự Sống, qua các sephiroth.
+Nhưng vấn đề là Thiên Chúa mở rộng qua Cây Sự Sống, qua các sephiroth.
 
 366
 00:39:04,860 --> 00:39:11,000
-Các sephiroth là những biểu hiện của Thiên Chúa.
+Vậy các sephiroth là những biểu hiện của Thiên Chúa.
 
 367
 00:39:09,060 --> 00:39:16,680
-Vậy Thiên Chúa sẽ lấp đầy khoảng trống bằng ánh sáng thiêng của Ngài.
+Và thế là Thiên Chúa sẽ lấp đầy khoảng trống bằng ánh sáng thiêng của Ngài.
 
 368
 00:39:13,160 --> 00:39:16,680
@@ -1488,23 +1488,23 @@ Khoảng trống chống cự quá mạnh.
 
 373
 00:39:38,180 --> 00:39:43,180
-Giờ đây, các tia sáng khác nhau tản ra khắp vũ trụ.
+Và giờ đây, các tia sáng khác nhau tản ra khắp vũ trụ.
 
 374
 00:39:40,600 --> 00:39:47,050
-Chúng thực sự bị chính vũ trụ, tức khoảng trống, bắt giữ.
+Và chúng thực sự bị chính vũ trụ, tức khoảng trống, bắt giữ.
 
 375
 00:39:48,600 --> 00:39:56,660
-Chúng bị nhốt kín trong những vỏ bọc.
+Và chúng bị nhốt kín trong những vỏ bọc.
 
 376
 00:39:53,810 --> 00:40:01,220
-Vậy trong vũ trụ, tức khoảng trống, có những tia sáng là các phương diện của Thiên Chúa.
+Vậy trong vũ trụ, trong khoảng trống ấy, có những tia sáng là các phương diện của Thiên Chúa.
 
 377
 00:40:01,780 --> 00:40:06,850
-Phía bên kia bắt giữ chúng và nhốt vào một vỏ bọc.
+Và phía bên kia bắt giữ chúng rồi nhốt chúng vào một vỏ bọc.
 
 378
 00:40:08,500 --> 00:40:12,920
@@ -1512,7 +1512,7 @@ Vào trong một vỏ bọc.
 
 379
 00:40:10,340 --> 00:40:15,640
-Rồi các tia sáng trao sự sống cho vũ trụ.
+Và rồi các tia sáng ấy đem lại sự sống cho vũ trụ.
 
 380
 00:40:12,920 --> 00:40:20,030
@@ -1520,7 +1520,7 @@ Vũ trụ ấy tồn tại độc lập với Thiên Chúa.
 
 381
 00:40:17,710 --> 00:40:25,830
-Vậy giờ đây nảy sinh đại họa này, xung đột cốt lõi này.
+Vậy giờ đây, ta đứng trước một đại họa, một xung đột cốt lõi.
 
 382
 00:40:22,580 --> 00:40:25,830
@@ -1528,11 +1528,11 @@ Vậy giờ đây nảy sinh đại họa này, xung đột cốt lõi này.
 
 383
 00:40:26,190 --> 00:40:30,840
-Vậy đâu là giải pháp?
+Thế thì giải pháp là gì?
 
 384
 00:40:28,780 --> 00:40:36,060
-Giải pháp là Thiên Chúa phải tạo ra một dân tộc mới mang tên người Do Thái.
+Giải pháp là Thiên Chúa phải tạo ra một dân tộc mới gọi là người Do Thái.
 
 385
 00:40:33,190 --> 00:40:36,060
@@ -1544,43 +1544,43 @@ Và sứ mệnh của người Do Thái là trở thành ánh sáng cho các dâ
 
 387
 00:40:44,150 --> 00:40:51,330
-Ở cấp độ vũ trụ, người Do Thái có sứ mệnh giải phóng các tia sáng khỏi vỏ bọc.
+Còn ở cấp độ vũ trụ, sứ mệnh của người Do Thái là giải phóng các tia sáng khỏi vỏ bọc.
 
 388
 00:40:48,850 --> 00:40:53,480
-Nhờ vậy, chúng lại được hợp nhất với Thiên Chúa.
+Vậy chúng có thể hợp nhất lại với Thiên Chúa.
 
 389
 00:40:51,330 --> 00:40:55,770
-Khi ấy, Thiên Chúa có thể hoàn thành sứ mệnh của Ngài.
+Và rồi Ngài có thể hoàn thành sứ mệnh.
 
 390
 00:40:53,490 --> 00:41:00,480
-Ngài sẽ lấp đầy vũ trụ bằng sự hoàn hảo, sự vĩnh cửu và sự bất biến của Ngài.
+Đó là lấp đầy vũ trụ bằng sự hoàn hảo, sự vĩnh cửu và sự bất biến của Ngài.
 
 391
 00:41:02,740 --> 00:41:09,420
-Đó là sứ mệnh của người Do Thái với tư cách dân tộc được chọn.
+Đó là sứ mệnh của người Do Thái, dân tộc được chọn.
 
 392
 00:41:06,920 --> 00:41:13,950
-Và dĩ nhiên, có rất nhiều cuộc tranh luận về cách thực hiện việc này.
+Và dĩ nhiên, người ta tranh luận rất nhiều về cách làm được việc này.
 
 393
 00:41:11,780 --> 00:41:19,220
-Chúng ta cũng sẽ xem xét những tranh luận đó trong suốt khóa học này.
+Và chúng ta cũng sẽ xem xét những tranh luận ấy suốt khóa học này.
 
 394
 00:41:16,860 --> 00:41:25,180
-Đa số người Do Thái tin rằng có một cách tốt nhất để cứu chuộc hoặc chữa lành vũ trụ.
+Theo đa số người Do Thái, có một cách tốt nhất để cứu chuộc hoặc chữa lành vũ trụ.
 
 395
 00:41:21,650 --> 00:41:25,180
-Đó là thông qua sự giác ngộ tâm linh.
+Đó là nhờ giác ngộ tâm linh.
 
 396
 00:41:26,730 --> 00:41:36,610
-Nói đơn giản, hãy yêu thương người lân cận của mình.
+Nói đơn giản là hãy yêu thương người lân cận của mình.
 
 397
 00:41:33,020 --> 00:41:36,610
@@ -1588,19 +1588,19 @@ Công bằng xã hội.
 
 398
 00:41:38,470 --> 00:41:45,360
-Vì thế, người Do Thái thường đi đầu trong các phong trào cải cách xã hội lớn.
+Và đó là lý do người Do Thái thường đi đầu trong các phong trào cải cách xã hội lớn.
 
 399
 00:41:46,960 --> 00:41:53,550
-Hãy nhớ lại Nam Phi vào thời apartheid.
+Các bạn hãy nhớ lại chuyện ở Nam Phi vào thời apartheid.
 
 400
 00:41:51,300 --> 00:41:57,130
-Chính người Do Thái đã hợp tác với người da đen để thúc đẩy bình đẳng ở nước này.
+Chính người Do Thái đã hợp tác với người da đen để thúc đẩy bình đẳng ở đó.
 
 401
 00:41:55,220 --> 00:42:01,190
-Quay về thập niên 1960, vào thời phong trào dân quyền ở Mỹ.
+Rồi các bạn nhìn lại phong trào dân quyền ở Mỹ vào thập niên 1960.
 
 402
 00:41:59,090 --> 00:42:06,590
@@ -1608,7 +1608,7 @@ Người Do Thái cũng hợp tác chặt chẽ với các lãnh đạo da đen,
 
 403
 00:42:04,900 --> 00:42:11,460
-Họ làm vậy để thúc đẩy công bằng xã hội trên khắp nước Mỹ.
+Họ làm vậy để thúc đẩy công bằng xã hội khắp nước Mỹ.
 
 404
 00:42:09,080 --> 00:42:14,090
@@ -1616,19 +1616,19 @@ Phong trào phản chiến chủ yếu do người Do Thái lãnh đạo.
 
 405
 00:42:11,460 --> 00:42:18,540
-Ngày nay, nhiều người Do Thái điều hành các chương trình DEI về đa dạng, công bằng và hòa nhập.
+Còn ngày nay, nhiều người Do Thái điều hành các chương trình DEI về đa dạng, công bằng và hòa nhập.
 
 406
 00:42:18,540 --> 00:42:27,840
-Ở các đại học Mỹ, phần lớn người biểu tình phản đối apartheid, à, phản đối nạn diệt chủng ở Gaza, là người Do Thái.
+Ở các trường đại học Mỹ, phần lớn người biểu tình phản đối apartheid, à, phản đối nạn diệt chủng ở Gaza, là người Do Thái.
 
 407
 00:42:25,450 --> 00:42:32,760
-Vì vậy, đa số người Do Thái tin rằng vai trò của họ là thúc đẩy công bằng xã hội trên thế giới.
+Vậy nên đa số người Do Thái tin rằng vai trò của họ là thúc đẩy công bằng xã hội trên thế giới.
 
 408
 00:42:30,400 --> 00:42:38,160
-Họ làm vậy bằng cách yêu thương người lân cận và mang công lý đến cho thế giới.
+Họ làm vậy bằng cách yêu thương người lân cận và bằng cách mang công lý đến cho thế giới.
 
 409
 00:42:35,790 --> 00:42:43,190
@@ -1636,7 +1636,7 @@ Người Do Thái tin rằng công lý ở bất cứ đâu cũng là công lý 
 
 410
 00:42:40,950 --> 00:42:50,480
-Vì thế, người Do Thái thường lên tiếng mạnh mẽ nhất cho công bằng và cải cách xã hội trên khắp thế giới.
+Và đó là lý do người Do Thái thường lên tiếng mạnh mẽ nhất cho công bằng xã hội và cải cách xã hội trên khắp thế giới.
 
 411
 00:42:48,160 --> 00:42:55,990
@@ -1644,19 +1644,19 @@ Vậy đó là điều đa số người Do Thái tin.
 
 412
 00:42:53,520 --> 00:42:58,050
-Nhưng một số người Do Thái lại nói thế này.
+Nhưng có một số người Do Thái lại nói thế này.
 
 413
 00:42:55,990 --> 00:43:02,510
-Các bạn biết không, chuyện này quá phức tạp.
+Các bạn biết sao không, chuyện này phức tạp quá.
 
 414
 00:43:00,320 --> 00:43:06,980
-Các bạn có thể hướng mình và mọi người trên thế giới đến giác ngộ tâm linh.
+Các bạn thử giúp chính mình và tất cả mọi người trên thế giới đạt giác ngộ tâm linh mà xem.
 
 415
 00:43:04,730 --> 00:43:12,820
-Nhưng giải phóng các tia sáng khỏi vỏ bọc theo cách ấy sẽ mất rất nhiều thời gian.
+Giải phóng các tia sáng khỏi vỏ bọc bằng cách đó thì biết đến bao giờ mới xong.
 
 416
 00:43:09,450 --> 00:43:15,400
@@ -1668,35 +1668,35 @@ Và người Do Thái tin rằng Thiên Chúa sẽ đến khi thế giới trở
 
 418
 00:43:21,250 --> 00:43:26,290
-Hoặc khi thế giới hoàn toàn chìm trong cái ác.
+Hoặc Ngài sẽ đến khi thế giới hoàn toàn chìm trong cái ác.
 
 419
 00:43:24,120 --> 00:43:28,630
-Hãy nhớ chuyện trong Kinh Thánh.
+Các bạn hãy nhớ chuyện trong Kinh Thánh.
 
 420
 00:43:26,290 --> 00:43:34,410
-Vì thế giới đầy cái ác, Thiên Chúa buộc phải đến, gây đại hồng thủy rồi dựng lại thế giới với sự giúp đỡ của Noah.
+Vì thế giới đầy cái ác, Thiên Chúa buộc phải đến gây đại hồng thủy, rồi dựng lại thế giới với sự giúp đỡ của Noah.
 
 421
 00:43:31,810 --> 00:43:39,540
-Hãy nhớ Abraham từng cố cứu Sodom và Gomorrah khỏi sự trừng phạt của Thiên Chúa như thế nào.
+Rồi nhớ Abraham từng tìm cách cứu Sodom và Gomorrah khỏi bàn tay trừng phạt của Thiên Chúa ra sao.
 
 422
 00:43:36,950 --> 00:43:44,300
-Vậy là thế giới đang ngả về cái ác, và Thiên Chúa sẽ đến can thiệp.
+Vậy nếu thế giới ngả về cái ác, Thiên Chúa sẽ đến can thiệp.
 
 423
 00:43:42,130 --> 00:43:49,430
-Vậy một lựa chọn là làm cho thế giới tốt đẹp, một việc biết đến bao giờ mới xong.
+Vậy hoặc là làm cho thế giới tốt đẹp, mà việc đó thì biết đến bao giờ mới xong.
 
 424
 00:43:46,410 --> 00:43:52,420
-Lựa chọn kia là làm cho thế giới thực sự chìm trong cái ác.
+Hoặc ta làm cho thế giới thật sự chìm trong cái ác.
 
 425
 00:43:49,430 --> 00:43:56,720
-Có hai cách để làm điều đó.
+Và có hai cách để làm điều đó.
 
 426
 00:43:52,420 --> 00:43:56,720
@@ -1704,11 +1704,11 @@ Cách thứ nhất là dẫn thế giới vào tội lỗi.
 
 427
 00:43:58,330 --> 00:44:06,160
-Tức là gieo rắc tội lỗi và cái ác khắp thế giới đến mức con người không còn khả năng được cứu chuộc.
+Tức là gieo rắc tội lỗi và cái ác khắp thế giới, đến mức con người không còn có thể được cứu chuộc.
 
 428
 00:44:02,940 --> 00:44:08,820
-Khi đó, Thiên Chúa sẽ buộc phải can thiệp.
+Và lúc đó Thiên Chúa sẽ buộc phải can thiệp.
 
 429
 00:44:06,160 --> 00:44:12,440
@@ -1716,7 +1716,7 @@ Khi đó, Thiên Chúa sẽ buộc phải can thiệp.
 
 430
 00:44:13,200 --> 00:44:21,640
-Xin nhắc lại, còn một cách khác mà chỉ một nhóm rất nhỏ trên thế giới nghĩ tới.
+Còn một cách khác, và xin nhắc lại, chỉ một nhóm rất nhỏ trên thế giới nghĩ tới cách này.
 
 431
 00:44:17,840 --> 00:44:25,540
@@ -1724,19 +1724,19 @@ Xin nhắc lại, còn một cách khác mà chỉ một nhóm rất nhỏ trên
 
 432
 00:44:26,030 --> 00:44:33,370
-Đó là sự phá hủy về mặt vật chất, chẳng hạn bằng chiến tranh, kể cả chiến tranh hạt nhân.
+Phá hủy về mặt vật chất, chẳng hạn bằng chiến tranh, bằng chiến tranh hạt nhân.
 
 433
 00:44:30,880 --> 00:44:37,970
-Vì xin nhắc lại, mục đích cuối cùng là giải phóng các tia sáng khỏi những vỏ bọc.
+Bởi mục đích cuối cùng, tôi xin nhắc lại, là giải phóng các tia sáng khỏi những vỏ bọc.
 
 434
 00:44:35,880 --> 00:44:42,270
-Các bạn có thể làm vậy bằng sự giác ngộ tâm linh.
+Các bạn có thể làm thế bằng sự giác ngộ tâm linh.
 
 435
 00:44:39,890 --> 00:44:44,190
-Khi ấy, các tia sáng tràn ngập vỏ bọc.
+Khi ấy, các tia sáng sẽ tràn ngập vỏ bọc.
 
 436
 00:44:42,270 --> 00:44:48,720
@@ -1744,27 +1744,27 @@ Hoặc các bạn cứ để vỏ bọc chinh phục cả thế giới.
 
 437
 00:44:46,440 --> 00:44:51,030
-Như thế sẽ buộc Thiên Chúa phải xuất hiện.
+Và như thế, Thiên Chúa sẽ buộc phải xuất hiện.
 
 438
 00:44:48,720 --> 00:44:53,740
-Hoặc thực sự phá hủy cả thế giới.
+Hoặc các bạn thật sự phá hủy cả thế giới.
 
 439
 00:44:51,030 --> 00:44:56,020
-Trong trường hợp đó, các vỏ bọc sẽ bị phá hủy.
+Vậy thì các vỏ bọc cũng sẽ bị phá hủy.
 
 440
 00:44:53,740 --> 00:45:01,740
-Bởi trong chiến tranh hạt nhân, vỏ bọc và thân thể các bạn đều bị hủy diệt.
+Bởi trong một cuộc chiến tranh hạt nhân, vỏ bọc bị hủy diệt, thân thể các bạn cũng bị hủy diệt.
 
 441
 00:44:59,000 --> 00:45:01,740
-Còn linh hồn của các bạn sẽ tồn tại vĩnh viễn.
+Nhưng linh hồn các bạn thì tồn tại vĩnh viễn.
 
 442
 00:45:02,090 --> 00:45:11,470
-Vậy một lần nữa, các bạn có thể thấy Kabbalah là một cách lý giải vũ trụ rất mạnh mẽ.
+Vậy, một lần nữa, các bạn thấy đấy, Kabbalah là một cách rất mạnh mẽ để hiểu vũ trụ.
 
 443
 00:45:09,190 --> 00:45:14,520
@@ -1772,7 +1772,7 @@ Và nhiều khi, đó là cách hiểu đúng về vũ trụ.
 
 444
 00:45:12,620 --> 00:45:20,230
-Nhưng đồng thời, một số tư tưởng trong Kabbalah dẫn đến những kết luận nguy hiểm.
+Nhưng đồng thời, cũng vì một số tư tưởng có trong Kabbalah, cách hiểu ấy dẫn đến những kết luận nguy hiểm.
 
 445
 00:45:20,640 --> 00:45:27,900
@@ -1780,31 +1780,31 @@ Và nói thẳng ra, chính những kết luận ấy, hay những tư tưởng 
 
 446
 00:45:28,590 --> 00:45:36,150
-Tôi cho rằng Kabbalah giúp ta hiểu rõ hơn cách các chính trị gia suy nghĩ.
+Tôi cho rằng Kabbalah giúp chúng ta hiểu rõ hơn cách các chính trị gia suy nghĩ.
 
 447
 00:45:33,630 --> 00:45:39,840
-Nó giúp ta hiểu rõ hơn cả lý thuyết trò chơi hay lịch sử.
+Nó giúp chúng ta hiểu rõ hơn cả lý thuyết trò chơi hay lịch sử.
 
 448
 00:45:37,640 --> 00:45:44,470
-Chưa hiểu Kabbalah thì ta không thể thực sự giải thích sự trỗi dậy của Trump hay cuộc chiến với Iran.
+Chưa hiểu Kabbalah thì ta không thể thật sự giải thích sự trỗi dậy của Trump, cũng không thể thật sự giải thích cuộc chiến với Iran.
 
 449
 00:45:42,110 --> 00:45:46,500
-Ta cũng không thể thực sự giải thích trí tuệ nhân tạo nếu chưa hiểu Kabbalah.
+Và ta cũng chẳng thật sự giải thích được trí tuệ nhân tạo nếu chưa hiểu Kabbalah.
 
 450
 00:45:46,610 --> 00:45:51,530
-Và đó chính là việc chúng ta sẽ làm trong suốt khóa học này.
+Và đó chính là việc chúng ta sẽ làm suốt khóa học này.
 
 451
 00:45:51,920 --> 00:45:59,800
-Vậy khóa học này sẽ khác với những khóa khác mà tôi từng dạy trước đây.
+Vậy khóa học này sẽ khác với những khóa tôi từng dạy trước đây.
 
 452
 00:45:57,730 --> 00:46:06,840
-Ở các khóa trước, tôi đã dạy trong một ngôi trường thực sự, với những học sinh thực sự.
+Vì ở các khóa trước, tôi dạy ở trường thật, với học sinh thật.
 
 453
 00:46:03,060 --> 00:46:09,320
@@ -1812,15 +1812,15 @@ Còn ở khóa học này, các bạn đoán xem?
 
 454
 00:46:06,840 --> 00:46:14,650
-Tôi đang ở nhà, và học viên duy nhất mà tôi có là vợ tôi.
+Tôi đang ở nhà, và học viên duy nhất của tôi là vợ tôi.
 
 455
 00:46:11,870 --> 00:46:21,250
-Nhân tiện, cô ấy cũng là cả đội sản xuất của tôi, một đội chỉ có một người.
+Và nhân tiện, cô ấy cũng là cả đội sản xuất của tôi, một đội chỉ có một người.
 
 456
 00:46:18,910 --> 00:46:26,960
-Cô ấy vừa là học viên, vừa có mặt trong buổi học.
+Vậy là cô ấy vừa là học viên, vừa ngồi dự lớp.
 
 457
 00:46:23,530 --> 00:46:29,230
@@ -1836,11 +1836,11 @@ Nhưng tôi tin đây là khóa học quan trọng nhất mà tôi từng dạy.
 
 460
 00:46:37,690 --> 00:46:44,400
-Tôi sẽ cố gắng làm cho khóa học này tốt nhất có thể cho các bạn.
+Và tôi sẽ cố gắng làm cho khóa học này tốt nhất có thể cho các bạn.
 
 461
 00:46:42,060 --> 00:46:48,650
-Để thực sự chống lại cái ác này, điều rất quan trọng là tất cả chúng ta hiểu Kabbalah là gì.
+Vì nếu thật sự muốn chống lại cái ác này, điều rất quan trọng là tất cả chúng ta hiểu Kabbalah là gì.
 
 462
 00:46:50,360 --> 00:46:56,780
@@ -1848,15 +1848,15 @@ Vậy tôi sẽ cố gắng giảng một hoặc hai buổi mỗi tuần, có kh
 
 463
 00:46:57,970 --> 00:47:06,730
-Nhưng vì tôi cũng sẽ đi xa vào năm mới, tôi không thể bảo đảm sẽ cập nhật khóa học mỗi tuần.
+Nhưng vì sang năm mới tôi cũng sẽ đi xa, tôi không thể bảo đảm tuần nào cũng có bài mới.
 
 464
 00:47:05,040 --> 00:47:10,910
-Tôi xin lỗi vì các bài sẽ ra từng đợt với lịch hơi thất thường.
+Thế nên các bài sẽ ra từng đợt, lịch sẽ hơi thất thường, và tôi xin lỗi các bạn về việc đó.
 
 465
 00:47:09,050 --> 00:47:17,990
-Nhưng xin nhắc lại, đó chỉ vì tôi muốn dốc hết sức để mang đến cho các bạn nội dung tốt nhất.
+Nhưng xin nhắc lại, đó chỉ vì tôi muốn làm hết sức mình để mang đến cho các bạn nội dung tốt nhất.
 
 466
 00:47:15,370 --> 00:47:21,040
@@ -1864,4 +1864,4 @@ Vậy cảm ơn các bạn rất nhiều vì đã đến hôm nay.
 
 467
 00:47:17,990 --> 00:47:21,050
-Tôi sẽ gặp lại các bạn vào buổi sau.
+Và tôi sẽ gặp lại các bạn vào buổi sau.

@@ -1,6 +1,6 @@
 # Kabbalah #1 — Thuở ban đầu
 
-Bản thuyết minh tiếng Việt cho bài giảng **Kabbalah #1: In the Beginning** của Predictive History, dài 47 phút 21 giây. Giọng giảng dùng «tôi – các bạn». [Video bài giảng](https://www.youtube.com/watch?v=BsdK3BekJZs)
+Bản thuyết minh tiếng Việt cho bài giảng **Kabbalah #1: In the Beginning** của Predictive History, dài 47 phút 21 giây. Lời dịch dùng «tôi – các bạn» và giữ các từ nối, lời nhấn, câu hỏi và phần lặp có chủ ý để đọc liền theo nhịp giảng. [Video bài giảng](https://www.youtube.com/watch?v=BsdK3BekJZs)
 
 ## Tệp trong dự án
 
