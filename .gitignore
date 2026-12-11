@@ -1,2 +1,16 @@
 __pycache__/
 *.py[cod]
+
+# Video dựng và video nguồn
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wmv
+*.flv
+*.mpg
+*.mpeg
+*.mts
+*.m2ts

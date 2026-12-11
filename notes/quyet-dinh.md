@@ -2,7 +2,9 @@
 
 Các số trong bảng là số cue của phụ đề tiếng Anh. Bản thuyết minh dùng lời giảng trực tiếp, xưng «tôi – các bạn». Các lập luận lịch sử, khoa học, tôn giáo và chính trị được chuyển theo quan điểm và mức độ khẳng định của giảng viên.
 
-## Khi chuyển lời sang tiếng Việt
+## Cách xử lý trong bản Kabbalah #1 hiện tại
+
+Quy trình áp dụng từ lượt dịch hoặc chỉnh sửa tiếp theo được ghi trong [quy tắc thuyết minh](quy-tac-thuyet-minh.md).
 
 - Gộp các mẩu liên tiếp khi chúng thuộc cùng một câu. Mỗi mục có một dòng lời thoại và tối đa một câu. Giữ từ nối để nghe rõ câu này tiếp câu kia ra sao, cùng với lời nhấn, câu hỏi dẫn dắt, ví dụ, số liệu và phần lặp có chủ ý. Chỉ lược tiếng đệm đứng riêng và lời vấp do ngập ngừng.
 - Mốc đầu của mỗi nhóm lấy từ cue đầu. Mốc cuối lấy từ cue kết thúc muộn nhất trong nhóm. Cách này giữ được toàn bộ cửa sổ nguồn khi mốc kết thúc giữa hai cue liền nhau lùi nhẹ.

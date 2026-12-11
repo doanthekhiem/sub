@@ -31,7 +31,7 @@ Agent kiểm định thời gian đối chiếu riêng hai SRT và bảng ánh x
 Các mục tiếng Việt 171 và 344 lấy mốc kết thúc từ mục nguồn 391 và 729 tương ứng. Trong mỗi nhóm, mục đứng trước có mốc kết thúc muộn hơn mục đứng sau 10 mili giây. Nhịp đọc được ước tính từ chữ viết. Cách đọc tên riêng, con số và nhịp ngắt câu sẽ ảnh hưởng đến thời lượng bản thu.
 
 ```powershell
-python tools/verify_timing.py 'Kabbalah #1 In the Beginning.srt' 'Kabbalah #1 In the Beginning.vi.srt' 'cue-map.tsv' --dubbing
+py -3 tools/verify_timing.py 'Kabbalah #1 In the Beginning.srt' 'translations/Kabbalah #1 In the Beginning.vi.srt' 'translations/Kabbalah #1 In the Beginning.cue-map.tsv' --dubbing
 ```
 
 SHA-256 của bản tiếng Việt đã kiểm định là `48946d30b91958c672b9156242c5ab14af27ce08ca9075d7b4dce10b16acaf69`.

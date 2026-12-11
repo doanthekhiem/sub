@@ -19,6 +19,12 @@ Cột cách đọc dành cho người thu âm. Các âm gợi ý bằng tiếng 
 | the void, emptiness | khoảng trống | Phần không gian trong cách giảng viên kể về sự sáng tạo. |
 | divine light, sparks of light, shell/husk/sheath | ánh sáng thiêng, tia sáng, vỏ bọc | Dùng một cách gọi cho các biến thể cùng chỉ lớp bao quanh tia sáng. |
 | Gnostic, spiritual enlightenment | ngộ đạo, giác ngộ tâm linh | Dùng «truyền thống ngộ đạo» khi nói về dòng tư tưởng, «giác ngộ» khi nói về sự thức tỉnh của cá nhân. |
+| Chabad-Lubavitch, Hasidic | Chabad-Lubavitch, thuộc Do Thái giáo Hasidic | Chabad-Lubavitch là tên phong trào. Các dạng *Habad*, *Harvard Luberge* và những biến thể tương tự trong SRT tập 2 được đối chiếu theo ngữ cảnh. [Cách viết của Chabad](https://www.chabad.org/library/article_cdo/aid/2346205/jewish/Proper-Spelling-and-Suggested-Language.htm) |
+| Rebbe, rabbi | vị Rebbe, rabbi | Giữ Rebbe khi nói về danh xưng lãnh đạo của phong trào. Rebbe đọc gần «RÉ-bờ». [Thuật ngữ của Chabad](https://www.chabad.org/therebbe/article_cdo/aid/149857/jewish/Glossary.htm) |
+| Messiah, messianic | Đấng Cứu Thế, liên quan đến Đấng Cứu Thế | Với *messianic plan*, diễn đạt theo câu, chẳng hạn «kế hoạch về Đấng Cứu Thế». |
+| emissary, shliach | sứ giả | Dùng cho người được Rebbe cử đi đại diện và truyền giảng. [Chabad-Lubavitch World Headquarters](https://www.lubavitch.com/about/shluchim/) |
+| Oslo Peace Process, Clean Break memo | tiến trình hòa bình Oslo, bản ghi nhớ Clean Break | Giữ tên Clean Break. Khi giảng viên gọi đó là *process* hoặc *plan*, dùng «kế hoạch Clean Break». |
+| deep state, neoconservatives | nhà nước ngầm, những người theo chủ nghĩa tân bảo thủ | Giữ cụm quy nguồn và mức độ khẳng định của người nói khi dùng trong lời giảng. |
 
 ## Triết học, khoa học và xã hội
 
